@@ -31,7 +31,7 @@ function qubieHash(s: string): number {
 const tldrStats = [
   { value: "$6.8M", label: "Raised in the token auction", accent: "pink" },
   { value: "500 ETH", label: "First major grant", accent: "teal" },
-  { value: "50+", label: "Active contributors", accent: "pink" },
+  { value: "50+", label: "Active contributors", accent: "gold" },
   {
     value: "26",
     label: "Governance proposals passed by the community",
@@ -220,7 +220,7 @@ const accentItalicClass = {
           <V2Cta
             href="https://quantumbiology.community"
             label="Join the community"
-            accent="pink"
+            accent="teal"
             external
           />
         </div>
@@ -241,10 +241,10 @@ const accentItalicClass = {
       <article class={`${bentoCard} lg:col-span-12`}>
         <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div class="lg:col-span-5">
-            <EyebrowLabel accent="pink">At a glance</EyebrowLabel>
+            <EyebrowLabel accent="teal">At a glance</EyebrowLabel>
             <h2 class={bentoHeading}>
               A community advancing
-              <em class="italic text-pink/90">quantum biology</em>, governed by
+              <em class="italic text-teal/90">quantum biology</em>, governed by
               QBIO.
             </h2>
             <p
@@ -261,13 +261,13 @@ const accentItalicClass = {
               <V2Cta
                 href="/explainer"
                 label="Read the full explainer"
-                accent="pink"
+                accent="teal"
                 external
               />
               <V2Cta
                 href="https://quantumbiology.community"
                 label="Join the community"
-                accent="pink"
+                accent="gold"
                 external
               />
             </div>
@@ -301,9 +301,9 @@ const accentItalicClass = {
       <!-- ============================================================= -->
       <article class={`${bentoCard} lg:col-span-12`}>
         <div class="mb-10">
-          <EyebrowLabel accent="pink" class="mb-4">The ecosystem</EyebrowLabel>
+          <EyebrowLabel accent="gold" class="mb-4">The ecosystem</EyebrowLabel>
           <h2 class={`${bentoHeading} max-w-3xl`}>
-            Where we sit in the <em class="italic text-pink/90">quantum biology</em> world.
+            Where we sit in the <em class="italic text-gold/90">quantum biology</em> world.
           </h2>
         </div>
         <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6">
@@ -451,7 +451,7 @@ const accentItalicClass = {
           class="flex flex-wrap items-end justify-between gap-6 border-b border-cream/10 px-6 py-6 md:px-8 md:py-8"
         >
           <h2 class={bentoHeading}>
-            Latest from the <em class="italic text-pink/90">field</em>.
+            Latest from the <em class="italic text-teal/90">field</em>.
           </h2>
         </div>
 
@@ -596,9 +596,9 @@ const accentItalicClass = {
       <!-- ============================================================= -->
       <article class={`${bentoCard} lg:col-span-12`}>
         <div class="mb-10">
-          <EyebrowLabel accent="pink" class="mb-4">Meet the team</EyebrowLabel>
+          <EyebrowLabel accent="teal" class="mb-4">Meet the team</EyebrowLabel>
           <h2 class={bentoHeading}>
-            The people <em class="italic text-pink/90">behind</em> the DAO.
+            The people <em class="italic text-teal/90">behind</em> the DAO.
           </h2>
         </div>
         <div
@@ -610,7 +610,7 @@ const accentItalicClass = {
                 <button
                   type="button"
                   data-bio-trigger={`home-${i}`}
-                  class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl bg-transparent hover:bg-pink/10 transition-colors cursor-pointer outline-none appearance-none border-0 focus-visible:ring-2 focus-visible:ring-pink focus-visible:ring-offset-2 focus-visible:ring-offset-plum-darkest"
+                  class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl bg-transparent hover:bg-teal/10 transition-colors cursor-pointer outline-none appearance-none border-0 focus-visible:ring-2 focus-visible:ring-pink focus-visible:ring-offset-2 focus-visible:ring-offset-plum-darkest"
                   aria-haspopup="dialog"
                   aria-controls={`bio-home-${i}`}
                 >
@@ -625,13 +625,13 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink mb-3">
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-teal mb-3">
                     {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                   <p class="font-sans text-sm text-cream/60 leading-relaxed">
                     {person.summary}
                   </p>
-                  <span class="mt-2 font-sans text-[12px] tracking-[0.18em] uppercase text-pink/70 group-hover:text-pink-light transition-colors">
+                  <span class="mt-2 font-sans text-[12px] tracking-[0.18em] uppercase text-teal/70 group-hover:text-teal transition-colors">
                     Read bio →
                   </span>
                 </button>
@@ -649,7 +649,7 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-teal">
                     {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
@@ -662,7 +662,7 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-teal">
                     {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
@@ -673,7 +673,7 @@ const accentItalicClass = {
             href="https://quantumbiology.community"
             target="_blank"
             rel="noopener noreferrer"
-            class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl hover:bg-pink/10 transition-colors"
+            class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl hover:bg-teal/10 transition-colors"
           >
             <div class="w-24 h-24 md:w-28 md:h-28 rounded-full mb-4 border border-dashed border-pink/40 bg-plum-deepest/40 flex items-center justify-center text-pink/70 group-hover:border-pink group-hover:text-pink transition-colors">
               <QuantumIcon name="discord" size={52} />
@@ -681,7 +681,7 @@ const accentItalicClass = {
             <h3 class="font-sans font-semibold text-sm text-cream mb-1">
               …and more
             </h3>
-            <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink/70 group-hover:text-pink-light transition-colors">
+            <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-teal/70 group-hover:text-teal transition-colors">
               Meet the whole crew on Discord →
             </p>
           </a>
@@ -786,14 +786,14 @@ const accentItalicClass = {
   <!-- ====================================================================== -->
   <section class="relative py-20 md:py-28">
     <div class="max-w-3xl mx-auto px-6 lg:px-12 text-center">
-      <EyebrowLabel accent="pink" class="mb-8">Questions</EyebrowLabel>
+      <EyebrowLabel accent="gold" class="mb-8">Questions</EyebrowLabel>
       <h2
         class="font-display text-3xl sm:text-4xl lg:text-5xl leading-[1.05] tracking-tight text-cream-warm mb-10"
       >
-        Still have <em class="italic text-pink/90">questions</em>?
+        Still have <em class="italic text-gold/90">questions</em>?
       </h2>
       <div class="inline-flex">
-        <V2Cta href="/faqs" label="See all FAQs" accent="pink" />
+        <V2Cta href="/faqs" label="See all FAQs" accent="teal" />
       </div>
     </div>
   </section>
