@@ -79,7 +79,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Yakuba Habibu",
     role: "Head Moderator",
-    icon: "spin",
+    img: "/images/team/yakuba.jpeg",
     summary:
       "Nigerian Web3 community builder, educator, and DeSci enthusiast with an NCE in Biology, currently pursuing a degree in Nursing.",
     bio: "Yakuba Habibu (“Cryptonurse”) is a Nigerian Web3 community builder, educator, and DeSci enthusiast with an NCE in Biology and currently pursuing a degree in Nursing. He is passionate about the intersection of biology, healthcare, science, and decentralized technology, with experience in community building, education, ecosystem engagement, and event organization. His goal is to contribute to innovative initiatives that connect science, technology, and people to create meaningful real-world impact.",
@@ -87,7 +87,7 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Paul Ojo",
     role: "Telegram Manager",
-    icon: "wave",
+    img: "/images/team/paul.jpeg",
     summary:
       "Communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations.",
     bio: "Paul Ojo (“DePaul”) is a communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations. He is a Core Contributor to the Quantum Biology DAO, where he is actively involved in DAO governance, operations, moderation, and community development.\n\nWith a background in English Language and Literature and experience across Web3 and decentralized science, Paul has worked in communications, content strategy, community management, and ecosystem development. He is particularly interested in building healthy, participatory communities around emerging scientific fields and helping translate complex ideas into accessible narratives.\n\nAt Quantum Biology DAO, his work focuses on supporting the day-to-day functioning of the DAO, facilitating community participation, contributing to governance processes, and helping coordinate initiatives across the wider ecosystem.",
