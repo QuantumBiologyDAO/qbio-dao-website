@@ -23,7 +23,7 @@ const { title, description, heading, updated } = Astro.props;
       </h1>
       {
         updated && (
-          <p class="mt-5 font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">
+          <p class="mt-5 font-mono text-[13px] tracking-[0.2em] uppercase text-pink/80">
             Last updated {updated}
           </p>
         )
@@ -34,7 +34,7 @@ const { title, description, heading, updated } = Astro.props;
   <div class="relative max-w-7xl mx-auto px-6 lg:px-12 pb-16 md:pb-24">
     <article class={`${bentoCard} legal-doc`}>
       <div
-        class="max-w-3xl font-sans text-[15px] text-cream leading-relaxed space-y-5 [&_h2]:font-display [&_h2]:text-xl [&_h2]:md:text-2xl [&_h2]:text-cream-warm [&_h2]:mt-10 [&_h2]:mb-1 [&_a]:text-pink [&_a:hover]:text-pink-light [&_a]:underline [&_a]:underline-offset-2 [&_ul]:space-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:space-y-3 [&_ol]:list-decimal [&_ol]:pl-5"
+        class="max-w-3xl font-sans text-[16px] text-cream leading-relaxed space-y-5 [&_h2]:font-display [&_h2]:text-xl [&_h2]:md:text-2xl [&_h2]:text-cream-warm [&_h2]:mt-10 [&_h2]:mb-1 [&_a]:text-pink [&_a:hover]:text-pink-light [&_a]:underline [&_a]:underline-offset-2 [&_ul]:space-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ol]:space-y-3 [&_ol]:list-decimal [&_ol]:pl-5"
       >
         <slot />
       </div>

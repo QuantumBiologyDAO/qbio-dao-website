@@ -34,4 +34,4 @@ export const bentoCard =
 export const bentoHeading =
   "font-display text-3xl md:text-4xl leading-[1.05] tracking-tight text-cream-warm";
 export const labelBase =
-  "font-sans text-[13px] tracking-[0.3em] uppercase mb-8";
+  "font-sans text-[14px] tracking-[0.3em] uppercase mb-8";

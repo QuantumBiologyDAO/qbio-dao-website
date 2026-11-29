@@ -107,11 +107,11 @@ const authorNameClass = isPaper
   ? "text-plum-darkest font-semibold"
   : "text-cream font-semibold";
 const authorRoleClass = isPaper
-  ? "text-plum-darkest/60 text-xs mt-0.5"
-  : "text-cream/60 text-xs mt-0.5";
+  ? "text-plum-darkest/60 text-[13px] mt-0.5"
+  : "text-cream/60 text-[13px] mt-0.5";
 const dividerClass = isPaper
-  ? "font-sans text-sm border-t border-plum-darkest/10 pt-4"
-  : "font-sans text-sm border-t border-cream/10 pt-4";
+  ? "font-sans text-[15px] border-t border-plum-darkest/10 pt-4"
+  : "font-sans text-[15px] border-t border-cream/10 pt-4";
 
 const navBtnClass = isPaper
   ? "inline-flex items-center justify-center w-11 h-11 rounded-full border border-plum-darkest/20 text-plum-darkest hover:bg-plum-darkest/5 hover:border-plum-darkest/40 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
@@ -175,7 +175,7 @@ const navBtnClass = isPaper
       {
         testimonials.map((t) => (
           <article class={cardClass}>
-            <span class="inline-block self-start px-3 py-1 rounded-full bg-pink/15 text-pink text-[12px] font-sans tracking-[0.2em] uppercase mb-5">
+            <span class="inline-block self-start px-3 py-1 rounded-full bg-pink/15 text-pink text-[13px] font-sans tracking-[0.2em] uppercase mb-5">
               {t.category}
             </span>
             <p class={quoteClass}>

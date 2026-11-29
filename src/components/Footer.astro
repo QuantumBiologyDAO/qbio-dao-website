@@ -75,7 +75,7 @@ const linkColumns = [
       {
         linkColumns.map((col) => (
           <div class="md:col-span-3">
-            <h3 class="font-sans text-xs uppercase tracking-[0.2em] text-cream/50 mb-4">
+            <h3 class="font-sans text-[13px] uppercase tracking-[0.2em] text-cream/50 mb-4">
               {col.heading}
             </h3>
             <ul class="space-y-3">
@@ -83,7 +83,7 @@ const linkColumns = [
                 <li>
                   <a
                     href={link.href}
-                    class="font-sans text-sm text-cream/80 hover:text-cream transition-colors"
+                    class="font-sans text-[15px] text-cream/80 hover:text-cream transition-colors"
                   >
                     {link.label}
                   </a>
@@ -97,10 +97,10 @@ const linkColumns = [
     <div
       class="border-t border-cream/10 pt-8 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4"
     >
-      <p class="font-sans text-xs text-cream/40">
+      <p class="font-sans text-[13px] text-cream/40">
         © {new Date().getFullYear()} Quantum Biology DAO. All rights reserved.
       </p>
-      <ul class="flex gap-6 font-sans text-xs text-cream/40">
+      <ul class="flex gap-6 font-sans text-[13px] text-cream/40">
         <li>
           <a href="/privacy" class="hover:text-cream transition-colors">Privacy</a>
         </li>
