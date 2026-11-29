@@ -76,12 +76,12 @@ export const teamMembers: TeamMember[] = [
     img: "/images/team/oliver.jpeg",
   },
   {
-    name: "Olli Payne",
+    name: "Olli Payne Anders",
     role: "Discord Manager",
     img: "/images/team/olli.jpeg",
     summary:
       "Founder and director of the Foundation for Future Aesthetics; moderator and community manager at the Quantum Biology DAO.",
-    bio: "Olli Payne is an optimist, a realist, and a futurist. She is the founder and director of the Foundation for Future Aesthetics, a Brooklyn-based nonprofit that uses art, design, and storytelling to help people imagine and pursue better futures. In her role at the Quantum Biology DAO, she serves as a moderator and community manager, helping to build and steward a spirit of decentralized governance in the field of Quantum Biology and beyond.",
+    bio: "Olli Payne Anders is an optimist, a realist, and a futurist. She is the founder and director of the Foundation for Future Aesthetics, a Brooklyn-based nonprofit that uses art, design, and storytelling to help people imagine and pursue better futures. In her role at the Quantum Biology DAO, she serves as a moderator and community manager, helping to build and steward a spirit of decentralized governance in the field of Quantum Biology and beyond.",
   },
   {
     name: "Yakuba Habibu",
