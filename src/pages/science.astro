@@ -119,14 +119,11 @@ const timelineEvents = [
 ];
 
 // Reversible off-switches (same pattern as SHOW_MERCH on the homepage):
-// the briefs ("Paths to commercialization") and tadpole-study links have no
-// URLs yet, so they're hidden until someone supplies them — flip the flag
-// and fill in the href to bring one back.
+// the briefs link points at the explainer's Briefs section; flip the flag to hide it.
 // "Further reading / Explore the foundations" section hidden 2026-11-29 per
 // Olli's call (Kyra: "a bundle of random sources"). Flip to true to restore.
 const SHOW_FOUNDATIONS = false;
-const SHOW_BRIEFS_LINK = false;
-const SHOW_TADPOLE_LINK = false;
+const SHOW_BRIEFS_LINK = true;
 
 const foundations = [
   { label: "FAQ", href: "/faqs", external: false },
@@ -138,10 +135,7 @@ const foundations = [
   { label: "The DAO, explained", href: "/explainer", external: true },
   { label: "QBio Ecosystem roadmap", href: "/roadmap", external: true },
   ...(SHOW_BRIEFS_LINK
-    ? [{ label: "Paths to commercialization", href: "#", external: false }]
-    : []),
-  ...(SHOW_TADPOLE_LINK
-    ? [{ label: "QBI study — tadpole", href: "#", external: false }]
+    ? [{ label: "Paths to commercialization", href: "/explainer#briefs", external: true }]
     : []),
   {
     label: "The origins of quantum biology",
@@ -424,8 +418,8 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
           So far, we've been particularly interested in two areas:
           <span class="text-pink">low-field magnetic effects</span>
           and <span class="text-pink">the radical pair mechanism</span>. These
-          make specific predictions and could explain phenomena from tadpole
-          development to human fertility.
+          make specific predictions and could explain phenomena in biology, including
+          human fertility.
         </p>
       </div>
 
@@ -450,7 +444,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         <blockquote
           class="font-display italic text-2xl md:text-3xl text-cream/90 leading-[1.2]"
         >
-          From <span class="text-pink">tadpole development</span> to human
+          From <span class="text-pink">weak magnetic fields</span> to human
           fertility.
         </blockquote>
       </aside>

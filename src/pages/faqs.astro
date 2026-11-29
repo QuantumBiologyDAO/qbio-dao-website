@@ -9,7 +9,7 @@ import { bentoCard, bentoHeading } from "../lib/v2-bg";
 const explainerUrl = "/explainer";
 
 type Block =
-  | { kind: "p"; text: string }
+  | { kind: "p"; text: string; link?: { label: string; href: string }; after?: string }
   | { kind: "ul"; items: string[] };
 
 interface FAQ {
@@ -41,7 +41,9 @@ const faqs: FAQ[] = [
     body: [
       {
         kind: "p",
-        text: "Quantum biology unlocks a fundamentally new way to actuate on biology. Check out how quantum biology overlaps with a wide array of fields in our briefs.",
+        text: "Quantum biology unlocks a fundamentally new way to actuate on biology. Check out how quantum biology overlaps with a wide array of fields in our ",
+        link: { label: "briefs", href: "/explainer#briefs" },
+        after: ".",
       },
     ],
   },
@@ -239,7 +241,7 @@ const faqs: FAQ[] = [
                 <div class="px-6 pb-6 pt-1 font-sans text-[15px] text-cream leading-relaxed space-y-3">
                   {f.body.map((block) =>
                     block.kind === "p" ? (
-                      <p>{block.text}</p>
+                      <p>{block.text}{block.link && (<a href={block.link.href} class="text-pink underline underline-offset-2 hover:text-pink-light">{block.link.label}</a>)}{block.after}</p>
                     ) : (
                       <ul class="list-disc pl-6 space-y-1.5 marker:text-pink/60">
                         {block.items.map((item) => (
