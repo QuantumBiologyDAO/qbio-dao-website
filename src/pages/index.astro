@@ -6,7 +6,7 @@ import EyebrowLabel from "../components/v2/EyebrowLabel.astro";
 import QuantumIcon from "../components/v2/QuantumIcon.astro";
 import { bentoCard, bentoHeading } from "../lib/v2-bg";
 import { getQubieCards } from "../lib/qubie";
-import { teamMembers as members } from "../lib/team";
+import { teamMembers as members, roleLines } from "../lib/team";
 
 // Qubie Report panel — back on (2026-11-29). Shows the 3 most recent
 // high-scoring papers/preprints from the Qubie feed, fetched at build time
@@ -285,7 +285,7 @@ const accentItalicClass = {
                     >
                       {s.value}
                     </p>
-                    <p class="font-sans text-[11px] md:text-[13px] tracking-[0.12em] uppercase text-cream/55 mt-3 leading-snug">
+                    <p class="font-sans text-[13px] md:text-[13px] tracking-[0.12em] uppercase text-cream/55 mt-3 leading-snug">
                       {s.label}
                     </p>
                   </div>
@@ -312,7 +312,7 @@ const accentItalicClass = {
               <article class="flex flex-col rounded-lg border border-cream/10 bg-plum-deepest/40 p-6 md:p-7 relative">
                 {org.youAreHere && (
                   <span
-                    class="absolute inline-flex items-center px-3 py-1.5 rounded-full bg-pink text-plum-darkest font-sans text-[10px] font-bold tracking-[0.18em] uppercase whitespace-nowrap"
+                    class="absolute inline-flex items-center px-3 py-1.5 rounded-full bg-pink text-plum-darkest font-sans text-[12px] font-bold tracking-[0.18em] uppercase whitespace-nowrap"
                     style="top: 0; left: 50%; transform: translate(-50%, -50%);"
                   >
                     You are here
@@ -320,7 +320,7 @@ const accentItalicClass = {
                 )}
                 <p
                   class:list={[
-                    "font-sans text-[10px] tracking-[0.25em] uppercase mb-4",
+                    "font-sans text-[12px] tracking-[0.25em] uppercase mb-4",
                     accentTextClass[org.accent],
                   ]}
                 >
@@ -601,7 +601,7 @@ const accentItalicClass = {
           </h2>
         </div>
         <div
-          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-10"
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12"
         >
           {
             members.map((person, i) =>
@@ -624,13 +624,13 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink mb-3">
-                    {person.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink mb-3">
+                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
-                  <p class="font-sans text-[11px] text-cream/55 leading-relaxed">
+                  <p class="font-sans text-sm text-cream/60 leading-relaxed">
                     {person.summary}
                   </p>
-                  <span class="mt-2 font-sans text-[10px] tracking-[0.18em] uppercase text-pink/70 group-hover:text-pink-light transition-colors">
+                  <span class="mt-2 font-sans text-[12px] tracking-[0.18em] uppercase text-pink/70 group-hover:text-pink-light transition-colors">
                     Read bio →
                   </span>
                 </button>
@@ -648,8 +648,8 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink">
-                    {person.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
               ) : (
@@ -661,8 +661,8 @@ const accentItalicClass = {
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {person.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink">
-                    {person.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
               ),
@@ -680,7 +680,7 @@ const accentItalicClass = {
             <h3 class="font-sans font-semibold text-sm text-cream mb-1">
               …and more
             </h3>
-            <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink/70 group-hover:text-pink-light transition-colors">
+            <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink/70 group-hover:text-pink-light transition-colors">
               Meet the whole crew on Discord →
             </p>
           </a>
@@ -709,13 +709,13 @@ const accentItalicClass = {
               ></span>
             </span>
             <span
-              class="font-mono text-[10px] tracking-[0.25em] uppercase text-cream"
+              class="font-mono text-[12px] tracking-[0.25em] uppercase text-cream"
             >
               QBIO://SHOP
             </span>
           </div>
           <div
-            class="flex items-center gap-2 font-mono text-[10px] tracking-[0.15em] uppercase text-cream/45"
+            class="flex items-center gap-2 font-mono text-[12px] tracking-[0.15em] uppercase text-cream/45"
           >
             <span>{merchProducts.length} items</span>
             <span class="text-cream/25">·</span>
@@ -766,7 +766,7 @@ const accentItalicClass = {
                   <h3 class="font-sans font-medium text-[14px] leading-snug text-cream line-clamp-2">
                     {p.name}
                   </h3>
-                  <p class="mt-2 flex items-center gap-2 font-mono text-[10px] tracking-wide text-cream/45">
+                  <p class="mt-2 flex items-center gap-2 font-mono text-[12px] tracking-wide text-cream/45">
                     <span>FROM</span>
                     <span class="text-pink">${p.minPrice.toFixed(2)}</span>
                   </p>
@@ -840,8 +840,8 @@ const accentItalicClass = {
               <h3 class="font-display text-2xl text-cream-warm mb-1">
                 {person.name}
               </h3>
-              <p class="font-sans text-[10px] tracking-[0.18em] uppercase text-pink">
-                {person.role}
+              <p class="font-sans text-[12px] tracking-[0.18em] uppercase text-pink">
+                {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
               </p>
             </div>
           </div>

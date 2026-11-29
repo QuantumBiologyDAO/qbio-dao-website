@@ -5,7 +5,7 @@ import EyebrowLabel from "../components/v2/EyebrowLabel.astro";
 import QuantumIcon from "../components/v2/QuantumIcon.astro";
 import { bentoCard, bentoHeading } from "../lib/v2-bg";
 import { dotGraphic } from "../lib/dot-graphic";
-import { teamMembers as contributors } from "../lib/team";
+import { teamMembers as contributors, roleLines } from "../lib/team";
 
 // Chain rendered as a field of dots (same protocol as the science neuron
 // and the qbio-token coin) so the hero graphics share one visual language.
@@ -310,7 +310,7 @@ const testimonials = [
                     </svg>
                   )}
                 </div>
-                <p class="font-sans text-[10px] tracking-[0.25em] uppercase text-pink/60 mb-2">
+                <p class="font-sans text-[12px] tracking-[0.25em] uppercase text-pink/60 mb-2">
                   {String(i + 1).padStart(2, "0")}
                 </p>
                 <h3 class="font-display text-lg md:text-xl text-cream-warm mb-3 leading-tight">
@@ -334,7 +334,7 @@ const testimonials = [
           The people <em class="italic text-pink/90">behind</em> the DAO.
         </h2>
         <div
-          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-10"
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12"
         >
           {
             contributors.map((c, i) =>
@@ -357,10 +357,10 @@ const testimonials = [
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {c.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink mb-3">
-                    {c.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink mb-3">
+                    {roleLines(c.role).map((l) => <span class="block">{l}</span>)}
                   </p>
-                  <span class="font-sans text-[10px] tracking-[0.18em] uppercase text-pink/70 group-hover:text-pink-light transition-colors">
+                  <span class="font-sans text-[12px] tracking-[0.18em] uppercase text-pink/70 group-hover:text-pink-light transition-colors">
                     Read bio →
                   </span>
                 </button>
@@ -378,8 +378,8 @@ const testimonials = [
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {c.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink">
-                    {c.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                    {roleLines(c.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
               ) : (
@@ -391,8 +391,8 @@ const testimonials = [
                   <h3 class="font-sans font-semibold text-sm text-cream mb-1">
                     {c.name}
                   </h3>
-                  <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink">
-                    {c.role}
+                  <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink">
+                    {roleLines(c.role).map((l) => <span class="block">{l}</span>)}
                   </p>
                 </div>
               ),
@@ -410,7 +410,7 @@ const testimonials = [
             <h3 class="font-sans font-semibold text-sm text-cream mb-1">
               …and more
             </h3>
-            <p class="font-sans text-[10px] uppercase tracking-[0.18em] text-pink/70 group-hover:text-pink-light transition-colors">
+            <p class="font-sans text-[12px] uppercase tracking-[0.18em] text-pink/70 group-hover:text-pink-light transition-colors">
               Meet the whole crew on Discord →
             </p>
           </a>
@@ -446,7 +446,7 @@ const testimonials = [
                         <p class="font-sans text-cream font-semibold text-sm">
                           {t.author}
                         </p>
-                        <p class="font-sans text-cream/50 text-[11px] mt-1 tracking-wide uppercase">
+                        <p class="font-sans text-cream/50 text-[13px] mt-1 tracking-wide uppercase">
                           {t.role}
                         </p>
                       </div>
@@ -555,8 +555,8 @@ const testimonials = [
               <h3 class="font-display text-2xl text-cream-warm mb-1">
                 {c.name}
               </h3>
-              <p class="font-sans text-[10px] tracking-[0.18em] uppercase text-pink">
-                {c.role}
+              <p class="font-sans text-[12px] tracking-[0.18em] uppercase text-pink">
+                {roleLines(c.role).map((l) => <span class="block">{l}</span>)}
               </p>
             </div>
           </div>

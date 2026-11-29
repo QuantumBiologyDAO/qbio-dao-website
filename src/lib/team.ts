@@ -27,8 +27,8 @@ export const teamMembers: TeamMember[] = [
     role: "Co-founder, Leader of Governance Working Group",
     img: "/images/team/geoff.jpeg",
     summary:
-      "CEO of the Quantum Biology Institute and founder of Leverage, focused on supporting revolutionary scientific research.",
-    bio: "Geoff Anders is the founder and CEO of Leverage, a research institute established in 2011 to support revolutionary scientific research. With a background in philosophy and social science, he leads Leverage's internal research and helps external research teams organize to make important scientific breakthroughs. His recent work focuses on the intersection of philosophy, science, and history, as it pertains especially to introspection, cognitive science, and artificial intelligence. Geoff is now the CEO of the Quantum Biology Institute and holds a PhD in Philosophy from Rutgers University and a BS in Economics from the Wharton School at the University of Pennsylvania.",
+      "CEO of Leverage Research, focused on supporting revolutionary scientific research.",
+    bio: "Geoff Anders is the founder and CEO of Leverage, a research institute established in 2011 to support revolutionary scientific research. With a background in philosophy and social science, he leads Leverage's internal research and helps external research teams organize to make important scientific breakthroughs. His recent work focuses on the intersection of philosophy, science, and history, as it pertains especially to introspection, cognitive science, and artificial intelligence. Geoff holds a PhD in Philosophy from Rutgers University and a BS in Economics from the Wharton School at the University of Pennsylvania.",
   },
   {
     name: "Dr. Alessandro Lodesani",
@@ -93,3 +93,9 @@ export const teamMembers: TeamMember[] = [
     bio: "Paul Ojo (“DePaul”) is a communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations. He is a Core Contributor to the Quantum Biology DAO, where he is actively involved in DAO governance, operations, moderation, and community development.\n\nWith a background in English Language and Literature and experience across Web3 and decentralized science, Paul has worked in communications, content strategy, community management, and ecosystem development. He is particularly interested in building healthy, participatory communities around emerging scientific fields and helping translate complex ideas into accessible narratives.\n\nAt Quantum Biology DAO, his work focuses on supporting the day-to-day functioning of the DAO, facilitating community participation, contributing to governance processes, and helping coordinate initiatives across the wider ecosystem.",
   },
 ];
+
+/** Titles with two parts ("Co-founder, CSO at QBI") render on two lines. */
+export function roleLines(role: string): string[] {
+  const i = role.indexOf(", ");
+  return i === -1 ? [role] : [role.slice(0, i), role.slice(i + 2)];
+}
