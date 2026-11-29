@@ -99,6 +99,14 @@ export const teamMembers: TeamMember[] = [
       "Communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations.",
     bio: "Paul Ojo (“DePaul”) is a communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations. He is a Core Contributor to the Quantum Biology DAO, where he is actively involved in DAO governance, operations, moderation, and community development.\n\nWith a background in English Language and Literature and experience across Web3 and decentralized science, Paul has worked in communications, content strategy, community management, and ecosystem development. He is particularly interested in building healthy, participatory communities around emerging scientific fields and helping translate complex ideas into accessible narratives.\n\nAt Quantum Biology DAO, his work focuses on supporting the day-to-day functioning of the DAO, facilitating community participation, contributing to governance processes, and helping coordinate initiatives across the wider ecosystem.",
   },
+  {
+    name: "Jennilyn Gaitan",
+    role: "QBI Liaison",
+    img: "/images/team/jen.jpeg",
+    summary:
+      "Operations and administration lead for the Quantum Biology Institute, with two decades of experience refining systems and processes.",
+    bio: "Jennilyn Gaitan graduated with a Bachelor of Science in Electronic Media and Film from Towson University. Since 2004, she has worked in various administrative and operational roles across multiple industries, including retail, higher education, photography, real estate, and small business operations. Jennilyn has a passion for creating and refining the systems and processes that businesses use, to run most efficiently, which has been a hallmark of her career. In November 2023, Jennilyn joined the Quantum Biology Institute, contributing her expertise to the administration and operations of the Institute.",
+  },
 ];
 
 /** Titles with two parts ("Co-founder, CSO at QBI") render on two lines. */
