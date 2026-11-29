@@ -25,7 +25,7 @@ const toc = [
 
 const budgetRows = [
   ["1", "Topic Map & Grant Assessment", "$10,000", "Jointly executed", "Science", "Roadmapping & grant administration"],
-  ["2", "Science Director", "—", "Hiring", "Science", "Topic Map & Grant Administration"],
+  ["2", "Science Director", "$60,000", "Hiring", "Science", "Topic Map & Grant Administration"],
   ["3", "Media", "$60,000", "Media Director", "Communications", "Twitter/X, YouTube"],
   ["4", "Community", "$10,000", "Jointly executed", "Communications", "Discord, TG, Twitter/X replies"],
   ["5", "Education", "$10,000", "Jointly executed", "Communications", "TBD"],
@@ -42,17 +42,13 @@ const proposals = [
   { id: "DP-5", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xe3511ee7b39235b7a0925b7833e75d94834a9c803c3659839a3b53ac3cc33534", text: "Funds the Quantum Biology Institute for February 2025.", status: "passed" },
   { id: "DP-6", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xdd3ebe7a06076b6e7ff58ee81f8b83cf9ee672c05953a59f33b35957860d682e", text: "Establishes the Quantum Biology DAO budget for 2025.", status: "passed" },
   { id: "DP-7", href: "https://docs.google.com/document/d/1yPQVMjD92QQ0Qh8lnUkBePKTREFpYITEiMm1doW02wI/edit?tab=t.0", text: "Funds the Quantum Biology Institute for March 2025.", status: "passed" },
-  { id: "DP-8", href: "https://common.xyz/quantum-biology-dao/discussion/775364-discussion-about-quantum-biology-institute-annual-2025-budget-proposal-v11", text: "Funds the Quantum Biology Institute’s proposed annual budget.", status: "rejected" },
-  { id: "DP-9", href: "https://common.xyz/quantum-biology-dao/discussion/943443-discussion-about-quantum-biology-institute-tideover-budget-for-april-25-proposal-v-10", text: "Funds the Quantum Biology Institute for April 2025.", status: "rejected" },
   { id: "DP-10", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xcd1fa9db619dc3603e643fd260af7ad965dade885597b6ee6eaf1c531cba0615", text: "Freezes Phase 2 of DAO governance while it is repaired.", status: "passed" },
   { id: "DP-11", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xae25b8a08ae6b31e7e269de05e8163e97403364dd801f72c83fa9f94636c1330", text: "Funds the Quantum Biology Institute for April 2025.", status: "passed" },
   { id: "DP-12", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x883fbb311a315ac795235f11fec526729040be9cf092e3962a9222a7023ea8fd", text: "Funds the Quantum Biology Institute for May 2025.", status: "passed" },
   { id: "DP-13", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xf2d9c8a30093aa202b115f3edc1b8720d150187cd374edf31ca27155f7a2b89d", text: "Extends freeze of Phase 2 of DAO governance.", status: "passed" },
   { id: "DP-14", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x2b40e07d8a0931ecc8a9f3db374484eb16c625a3df3e988de65042b9ae1b5c88", text: "Reactivates Phase 2 of DAO governance and adds a token gate.", status: "passed" },
   { id: "DP-15", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x085c8d22e05852bae6c65dd14136780dff8e783abd145d4b3c281e83bfc43b14", text: "Updates working groups (committees) and adds committee leaders.", status: "passed" },
-  { id: "DP-16", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xda568d857cb4b0bce0d54f51c2b027058ea5866fc7a2d3f5083bad8358fd5d15", text: "Funds the Quantum Biology Institute for June 2025.", status: "quorum not met" },
   { id: "DP-17", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x5f24a4727ba8c1e62526ba53f2bb7579c81170b6dc3dbfe5c9d3342b27903678", text: "Institutes a provision treasury mgmt plan while a new one is created.", status: "passed" },
-  { id: "DP-18", href: "https://docs.google.com/document/d/19al9qcwnCLOOsslvrAduNKvSky7LINos2b1tr1mEujs/edit?tab=t.0", text: "Various small governance amendments.", status: "not advanced" },
   { id: "DP-19", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x68973a16167b5cb4a3f02887eaa4727317b3517a7c3eb5711f4bad5cb90ebada", text: "Funds the Quantum Biology Institute for June 2025.", status: "passed" },
   { id: "DP-20", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x42f9b095a0c1167f133ff847d79c997a1a2733c4fae875138d366c4b1573e188", text: "Grants 500 ETH for the Quantum Biology Institute.", status: "passed" },
   { id: "DP-21", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xb4aa564adfe2e7c002b4d9ac58678ac2be0128d165be294193a7b95e444ad960", text: "Institutes a mid-term treasury management policy.", status: "passed" },
@@ -434,7 +430,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Annual 2025 Budget</h3>
           <p>
-            The DAO has a budget of $120,000 for February 2025 through January
+            The DAO has a budget of $180,000 for February 2025 through January
             2026. It is allocated as follows; details are included in <a
               href="https://snapshot.box/#/s:qbio.eth/proposal/0xdd3ebe7a06076b6e7ff58ee81f8b83cf9ee672c05953a59f33b35957860d682e"
               target="_blank"
@@ -474,7 +470,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               <tr class="bg-plum-deepest/30">
                 <td class="px-4 py-3"></td>
                 <td class="px-4 py-3 font-sans text-[14px] font-semibold text-cream">Total</td>
-                <td class="px-4 py-3 font-sans text-[14px] font-semibold text-cream">$120,000</td>
+                <td class="px-4 py-3 font-sans text-[14px] font-semibold text-cream">$180,000</td>
                 <td class="px-4 py-3" colspan="3"></td>
               </tr>
             </tbody>
@@ -496,13 +492,8 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Passed Proposals</h3>
           <p>
-            Through DP-20, the Quantum Biology DAO considered twenty
-            proposals, of which sixteen reached Phase 3 and were passed, one
-            reached Phase 3 but quorum was not met, two reached Phase 2 and
-            were defeated, and one was left in Phase 1 and has not yet
-            advanced. Ten more have passed since then, for a total of
-            twenty-six passed proposals. After DP-20, only passed proposals
-            are listed. These proposals are:
+            The Quantum Biology DAO has passed twenty-six proposals on
+            Snapshot. These proposals are:
           </p>
           <ul class="space-y-2">
             {
@@ -948,7 +939,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               target="_blank"
               rel="noopener noreferrer"
               class={lk}>roadmap</a
-            >, the Incubator is slated to launch in mid-2025:
+            >, the Incubator’s launch date is TBD:
           </p>
           <p>
             It was planned that the Quantum Biology Institute and the Quantum
