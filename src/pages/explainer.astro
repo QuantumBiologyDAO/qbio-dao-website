@@ -15,7 +15,7 @@ const lk = "text-pink hover:text-pink-light underline underline-offset-2";
 const toc = [
   { label: "Vision", href: "#vision" },
   { label: "Governance", href: "#governance" },
-  { label: "Committees", href: "#committees" },
+  { label: "Working Groups", href: "#working groups" },
   { label: "Activities", href: "#activities" },
   { label: "Team", href: "#team" },
   { label: "Affiliates", href: "#affiliates" },
@@ -24,13 +24,14 @@ const toc = [
 ];
 
 const budgetRows = [
-  ["1", "Science Admin", "$10,000", "Jointly executed", "Science", "Roadmapping & grant administration"],
-  ["2", "Media", "$60,000", "Media Director", "Communications", "Twitter/X, YouTube"],
-  ["3", "Community", "$10,000", "Jointly executed", "Communications", "Discord, TG, Twitter/X replies"],
-  ["4", "Education", "$10,000", "Jointly executed", "Communications", "TBD"],
-  ["5", "Operations", "$10,000", "TBD", "Operations", "Tracking contributions, legal"],
-  ["6", "Technology", "$10,000", "TBD", "TBD", "Website, web3"],
-  ["7", "Other", "$10,000", "—", "—", "Everything else"],
+  ["1", "Topic Map & Grant Assessment", "$10,000", "Jointly executed", "Science", "Roadmapping & grant administration"],
+  ["2", "Science Director", "—", "Hiring", "Science", "Topic Map & Grant Administration"],
+  ["3", "Media", "$60,000", "Media Director", "Communications", "Twitter/X, YouTube"],
+  ["4", "Community", "$10,000", "Jointly executed", "Communications", "Discord, TG, Twitter/X replies"],
+  ["5", "Education", "$10,000", "Jointly executed", "Communications", "TBD"],
+  ["6", "Operations", "$10,000", "TBD", "Operations", "Tracking contributions, legal"],
+  ["7", "Technology", "$10,000", "TBD", "TBD", "Website, web3"],
+  ["8", "Other", "$10,000", "—", "—", "Everything else"],
 ];
 
 const proposals = [
@@ -54,6 +55,16 @@ const proposals = [
   { id: "DP-18", href: "https://docs.google.com/document/d/19al9qcwnCLOOsslvrAduNKvSky7LINos2b1tr1mEujs/edit?tab=t.0", text: "Various small governance amendments.", status: "not advanced" },
   { id: "DP-19", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x68973a16167b5cb4a3f02887eaa4727317b3517a7c3eb5711f4bad5cb90ebada", text: "Funds the Quantum Biology Institute for June 2025.", status: "passed" },
   { id: "DP-20", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x42f9b095a0c1167f133ff847d79c997a1a2733c4fae875138d366c4b1573e188", text: "Grants 500 ETH for the Quantum Biology Institute.", status: "passed" },
+  { id: "DP-21", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xb4aa564adfe2e7c002b4d9ac58678ac2be0128d165be294193a7b95e444ad960", text: "Institutes a mid-term treasury management policy.", status: "passed" },
+  { id: "DP-24", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x1cb25e47818e43a1c4b8e70c57b41dbdbc815e681d817a8a2a744d69e3d4c012", text: "Continues Kyra Gardner’s work as Media Director for 2026, with $60,000 for the year.", status: "passed" },
+  { id: "DP-25", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x527d2b23b50c6fbdc0259e43b0e7b6eacbc1c686c4e38644df1f14bb0eb28fc4", text: "Provides up to $1.2 million in funding for the Quantum Biology Institute over six months.", status: "passed" },
+  { id: "DP-26", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x88526b8de92c402ff9c8a9664cc642071ea290a44abba1ee2f0ad3ee3715d8d3", text: "Allocates $6,000 to update the DAO’s website.", status: "passed" },
+  { id: "DP-27", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xf9d8a9556d03ccbdd172483843999749d0cba3720ebcb6ce583582123cd05e33", text: "Allocates $10,000 for the DAO’s 2026 operations budget.", status: "passed" },
+  { id: "DP-28", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x4dcb714ace819a84f5b3e6ce472ef3cdf076c7e517939429c2f76f46f6a16e4c", text: "Restructures the Science Working Group and establishes a paid, part-time Science Director.", status: "passed" },
+  { id: "DP-30", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x34f5c9932ee2140e9ee4a1f2e84b18a36d9761731a975127678071ca5856dc4b", text: "Establishes a Large Token Holder Council.", status: "passed" },
+  { id: "DP-31", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x8f3648ee0362e233d547b7a6fa8c942925269deede4b11b12a92b19de7f0bd6c", text: "Establishes reporting channels for DAO Operations, the Treasury, and the Quantum Biology DAO Association.", status: "passed" },
+  { id: "DP-32", href: "https://snapshot.box/#/s:qbio.eth/proposal/0xb6cc9daf097c4b88c58d71fcbe5e2dab493d7b511b53edbb62bc538e3950d273", text: "Allocates $10,000 each for Communications, Events, and Other in the 2026 budget.", status: "passed" },
+  { id: "DP-36", href: "https://snapshot.box/#/s:qbio.eth/proposal/0x2872510cb9f1310c1738f6db309230c9e8f972c0ffa242ccd879f9655e46ee15", text: "Approves a sponsored research agreement with the Quantum Biology Institute.", status: "passed" },
 ];
 
 const briefs = [
@@ -75,19 +86,19 @@ const briefs = [
   { label: "The Tadpole Experiment", href: "https://cdn.prod.website-files.com/6683bbfaeb9eda2dfe4bdcde/670fb36db5dc042daeec9f22_The%20Tadpole%20Experiment.pdf" },
 ];
 
-const historySummary = [
-  "Pre-History 📜  ???",
-  "Incubation 🌱  April-November 2024",
-  "Debut 🕺  November 2024",
-  "Token Auction 🪙 December 2024",
-  "Initial Setup 🏗️ December 2024-January 2025",
-  "Token Launch 🚀 January 2025",
-  "Two Crashes ☄️ January-February 2025",
-  "Two Hacks 🔓  March-April 2025",
-  "Recovery 💪  May 2025",
-  "Setup Complete ☑️ May 2025",
-  "First Major Grant 💰 June 2025",
-  "Next Steps 🛣️  June 2025-",
+const historyDates = [
+  "???",
+  "April-November 2024",
+  "November 2024",
+  "December 2024",
+  "December 2024-January 2025",
+  "January 2025",
+  "January-February 2025",
+  "March-April 2025",
+  "May 2025",
+  "May 2025",
+  "June 2025",
+  "June 2025-Today",
 ];
 
 const bodyText = "font-sans text-[16px] text-cream leading-relaxed space-y-5";
@@ -96,7 +107,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
 <V2Layout
   title="Explainer — Quantum Biology DAO"
-  description="The Quantum Biology DAO, explained — vision, governance, committees, activities, team, affiliates, and history."
+  description="The Quantum Biology DAO, explained — vision, governance, working groups, activities, team, affiliates, and history."
 >
   <!-- ====================================================================== -->
   <!-- HERO                                                                   -->
@@ -117,7 +128,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           The Quantum Biology DAO is a founder-led community-centric
           organization with the mission of advancing the field of quantum
           biology. It uses a crypto token, QBIO, for governance. The DAO has
-          its own budget, committees, and priorities, and is now both the
+          its own budget, working groups, and priorities, and is now both the
           largest organization in the field of quantum biology and the premier
           funder, with the best social media profile and the most competitive
           games of quantum biology trivia. Anyone can help us push forward the
@@ -298,7 +309,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               class={lk}>QBIO</a
             >, which is an Ethereum-based crypto token, to manage voting
             power. The DAO passes proposals pertaining to governance,
-            committees, grants, treasury management, the QBIO token, and any
+            working groups, grants, treasury management, the QBIO token, and any
             other topic related to advancing the field of quantum biology.
           </p>
           <p>
@@ -485,11 +496,13 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Passed Proposals</h3>
           <p>
-            To date, the Quantum Biology DAO has considered twenty proposals,
-            of which sixteen reached Phase 3 and were passed, one reached
-            Phase 3 but quorum was not met, two reached Phase 2 and were
-            defeated, and one was left in Phase 1 and has not yet advanced.
-            These proposals are:
+            Through DP-20, the Quantum Biology DAO considered twenty
+            proposals, of which sixteen reached Phase 3 and were passed, one
+            reached Phase 3 but quorum was not met, two reached Phase 2 and
+            were defeated, and one was left in Phase 1 and has not yet
+            advanced. Ten more have passed since then, for a total of
+            twenty-six passed proposals. After DP-20, only passed proposals
+            are listed. These proposals are:
           </p>
           <ul class="space-y-2">
             {
@@ -516,17 +529,17 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
       </article>
 
       <!-- COMMITTEES -->
-      <article id="committees" class={`${bentoCard} scroll-mt-28`}>
-        <EyebrowLabel accent="pink">Committees</EyebrowLabel>
+      <article id="working groups" class={`${bentoCard} scroll-mt-28`}>
+        <EyebrowLabel accent="pink">Working Groups</EyebrowLabel>
         <h2 class={`${bentoHeading} mb-8`}>
-          The <em class="italic text-pink/90">committees</em>.
+          The <em class="italic text-pink/90">working groups</em>.
         </h2>
         <div class={`${bodyText} max-w-3xl`}>
           <p>
-            The DAO conducts its business through a set of committees (or
-            “working groups”). Right now, there are five committees: Science,
-            Communications, Product, Treasury, and Operations. Each committee
-            has one or more leaders. The details of how committees work are
+            The DAO conducts its business through a set of working groups.
+            Right now, there are seven working groups: Science,
+            Communications, Product, Treasury, Operations, Governance, and
+            IP. Each working group has one or more leaders. The details of how working groups work are
             described in <a
               href="https://snapshot.box/#/s:qbio.eth/proposal/0x247a55a49740a77a7b333b7bae8e5a649564c30c0b50f5679ef21237bc3fecf1"
               target="_blank"
@@ -542,7 +555,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Science</h3>
           <p>
-            The Science committee reviews papers and discusses hypotheses
+            The Science working group reviews papers and discusses hypotheses
             pertaining to quantum biology, contributes to the DAO’s scientific
             planning, helps to determine priorities for grants to scientists
             and advises the DAO on science-related matters. It is currently
@@ -551,7 +564,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Communications</h3>
           <p>
-            The Communications committee manages social media and the
+            The Communications working group manages social media and the
             community Discord, maintains community engagement and motivation,
             enforces community standards, and leads the effort to educate
             people about quantum biology and the Quantum Biology DAO. It is
@@ -560,24 +573,38 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
 
           <h3 class={h3Class}>Product</h3>
           <p>
-            The Product committee designs instruments to be used in quantum
+            The Product working group designs instruments to be used in quantum
             biology research, with an eye to commercialization. This involves
             identifying market opportunities and potential customers, as well
             as making and executing marketing and distribution plans. It is
-            led by Geoff Anders and Alessandro Lodesani.
+            led by Eren Targ.
           </p>
 
           <h3 class={h3Class}>Treasury</h3>
           <p>
-            The Treasury committee develops and executes the strategy for
-            managing the DAO’s treasury. It is led by Mike Montague.
+            The Treasury working group develops and executes the strategy for
+            managing the DAO’s treasury. Its leader is to be determined.
           </p>
 
           <h3 class={h3Class}>Operations</h3>
           <p>
-            The Operations committee tracks contributions from community
+            The Operations working group tracks contributions from community
             members, manages scheduling, tracks spending, and maintains legal
-            compliance. It is led by Jennilyn Gaitan.
+            compliance. Its leader is to be determined.
+          </p>
+
+          <h3 class={h3Class}>Governance</h3>
+          <p>
+            The Governance working group works on the DAO’s governance in a
+            way that reflects the ethos of Progressive Decentralization. It
+            is led by Geoff Anders.
+          </p>
+
+          <h3 class={h3Class}>IP</h3>
+          <p>
+            The IP working group manages the DAO’s intellectual property
+            relationships with DAO grantees and with the projects and products
+            the DAO funds.
           </p>
         </div>
       </article>
@@ -638,7 +665,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               <span>
                 <strong class="text-cream-warm">Organizational setup.</strong>
                 The DAO also set up its own governance structure and
-                committees, selected committee leaders, divided tasks, and
+                working groups, selected working group leaders, divided tasks, and
                 took steps to ensure organizational efficiency.
               </span>
             </li>
@@ -679,19 +706,17 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             weak. These may be effects that researchers and government bodies
             looking at health effects are unaware of.
           </p>
-          <p class="text-cream/60 text-[14px]">The Science committee will cover this.</p>
+          <p class="text-cream/60 text-[14px]">The Science working group will cover this.</p>
           <p>
-            <strong class="text-cream-warm">DAO website refresh</strong> — The
-            DAO’s <a
-              href="http://quantumbiology.xyz"
-              target="_blank"
-              rel="noopener noreferrer"
-              class={lk}>website</a
-            > is sorely out of date. It was current in December 2024 when the
-            initial fundraise took place. However, a lot has happened in the
-            months since then.
+            <strong class="text-cream-warm">Content creation and education</strong>
+            — The DAO is building out content and education initiatives to
+            help more people understand quantum biology and the Quantum
+            Biology DAO.
           </p>
-          <p class="text-cream/60 text-[14px]">The Communications committee will cover this.</p>
+          <p class="text-cream/60 text-[14px]">
+            These are spearheaded by the Communications Director and the
+            members of the Communications working group.
+          </p>
           <p>
             <strong class="text-cream-warm">First patent and tokenized IP</strong>
             — One reason scientists do not look into quantum biology is that
@@ -705,7 +730,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             for blockchain technology.
           </p>
           <p class="text-cream/60 text-[14px]">
-            This is the Product committee’s first project. See <a
+            This is the Product working group’s first project. See <a
               href="/roadmap"
               target="_blank"
               rel="noopener noreferrer"
@@ -719,7 +744,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             communication with the DAO’s stakeholders, designed to optimize
             the DAO’s management of risk.
           </p>
-          <p class="text-cream/60 text-[14px]">This is the Treasury committee’s aim.</p>
+          <p class="text-cream/60 text-[14px]">This is the Treasury working group’s aim.</p>
         </div>
       </article>
 
@@ -733,7 +758,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           <p>
             The Quantum Biology DAO was originally founded by Geoff Anders,
             Alessandro Lodesani, and Clarice Aiello. It is now composed of its
-            Core Contributors, committee leaders and participants, QBIO token
+            Core Contributors, working group leaders and participants, QBIO token
             holders and other members of the community lurking in the Discord
             or elsewhere.
           </p>
@@ -743,7 +768,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             Core Contributors to the DAO are people who put substantial effort
             into making the DAO work. They have special powers, which include
             approving proposals to pass from Phase 1 to Phase 2 of governance
-            and directing the committees; details are described in <a
+            and directing the working groups; details are described in <a
               href="https://snapshot.box/#/s:qbio.eth/proposal/0xedf4358db1235da966d4fa90c1a8faef492dc307a34dfdc9631dfbb1251b0341"
               target="_blank"
               rel="noopener noreferrer"
@@ -763,8 +788,11 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           </p>
           <ul class="space-y-2">
             <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Kyra Gardner</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Mike Montague</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Jennilyn Gaitan</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Yakuba Habibu</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Paul Ojo</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Oliver Carefull</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Olli Payne Anders</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Jonathan Heppner</span></li>
           </ul>
           <p>
             Over time, in accordance with the ethos of progressive
@@ -773,9 +801,9 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             single person or group of people will decrease.
           </p>
 
-          <h3 class={h3Class}>Committee Leaders</h3>
+          <h3 class={h3Class}>Working Group Leaders</h3>
           <p>
-            DAO committee leaders are selected by DAO proposal. Their powers
+            DAO working group leaders are selected by DAO proposal. Their powers
             and responsibilities are described in <a
               href="https://snapshot.box/#/s:qbio.eth/proposal/0x247a55a49740a77a7b333b7bae8e5a649564c30c0b50f5679ef21237bc3fecf1"
               target="_blank"
@@ -788,17 +816,17 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               class={lk}>DP-15</a
             >.
           </p>
-          <p>The current committee leaders are:</p>
+          <p>The current working group leaders are:</p>
           <ul class="space-y-2">
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Geoff Anders — Product</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Alessandro Lodesani — Product</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Geoff Anders — Governance</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Eren Targ — Product</span></li>
             <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Kyra Gardner — Communications</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Mike Montague — Treasury</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Jennilyn Gaitan — Operations</span></li>
             <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Jonathan Heppner — Science</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Treasury — TBD</span></li>
+            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Operations — TBD</span></li>
           </ul>
           <p>
-            By default, committee leaders retain their positions for one year.
+            By default, working group leaders retain their positions for one year.
             The current set of leaders was affirmed at the end of May, 2025 in
             <a
               href="https://snapshot.box/#/s:qbio.eth/proposal/0x085c8d22e05852bae6c65dd14136780dff8e783abd145d4b3c281e83bfc43b14"
@@ -811,17 +839,17 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           <h3 class={h3Class}>Community Members</h3>
           <p>
             Beyond leaders, the DAO has many community members. Community
-            members attend DAO committee meetings, vote on DAO proposals, join
+            members attend DAO working group meetings, vote on DAO proposals, join
             in fun activities like the semi-monthly quantum biology trivia
             contest, and so forth.
           </p>
           <p>
             There are presently more than twenty-five community members, not
-            counting Core Contributors and committee leaders, including
+            counting Core Contributors and working group leaders, including
             Royalty, Kenichi, Mikasa | Scribe, iFun, Scagria, Nonye, DePaul,
             Cryptonurse, Gavin, TheWeb5’sASI, Eagleye, gbarbied, goldenGM,
             Erik Van Winkle, Odetta, James Sinka, Limbofeather, Michael_019,
-            Misery, Olli Payne, Reneedaos, Stanley Bishop (aka Science
+            Misery, Olli Payne Anders, Reneedaos, Stanley Bishop (aka Science
             Stanley), Silent Spring | Product, Timmygram, Zicjoe, Leo Boltz,
             Ash Manchester, and others.
           </p>
@@ -839,12 +867,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           <h3 class={h3Class}>Service Providers</h3>
           <p>
             The Quantum Biology DAO works with a few service providers who are
-            close enough to count as part of the community. These are <a
-              href="https://smarterwith.science/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class={lk}>Smarter With Science</a
-            >, a science education firm, and <a
+            close enough to count as part of the community. This includes <a
               href="https://www.bio.xyz/"
               target="_blank"
               rel="noopener noreferrer"
@@ -860,6 +883,14 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             contest, is Qubie, the quantum biology fish. Qubie is a new member
             of the team and we expect great things!
           </p>
+          <img
+            src="/images/brand/qubie.png"
+            alt="Qubie, the Quantum Biology DAO mascot: a plum-colored fish with a glowing DNA helix"
+            width="446"
+            height="316"
+            loading="lazy"
+            class="h-auto w-full max-w-sm"
+          />
         </div>
       </article>
 
@@ -873,24 +904,12 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
           <p>
             The Quantum Biology DAO is affiliated with a number of groups,
             movements, and organizations, including many similar DAOs. The
-            most important of these are the Quantum Biology Ecosystem, the
-            Decentralized Science movement, and the BIO ecosystem.
+            most important of these are the Quantum Biology Institute, the
+            Quantum Biology Incubator, the Decentralized Science movement, and
+            the BIO ecosystem.
           </p>
 
-          <h3 class={h3Class}>Quantum Biology Ecosystem</h3>
-          <p>
-            The <a
-              href="http://quantumbiology.eco"
-              target="_blank"
-              rel="noopener noreferrer"
-              class={lk}>Quantum Biology Ecosystem</a
-            > is a network of three organizations:
-          </p>
-          <ul class="space-y-2">
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Quantum Biology Institute</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Quantum Biology DAO</span></li>
-            <li class="flex gap-3"><span class="text-pink/70 shrink-0">—</span><span>Quantum Biology Incubator</span></li>
-          </ul>
+          <h3 class={h3Class}>Quantum Biology Institute</h3>
           <p>
             The <a
               href="http://quantumbiology.org"
@@ -912,32 +931,8 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             the team, which includes Alessandro Lodesani, Mike Montague,
             Jennilyn Gaitain, and others.
           </p>
-          <p>
-            The <a
-              href="http://quantumbiology.xyz"
-              target="_blank"
-              rel="noopener noreferrer"
-              class={lk}>Quantum Biology DAO</a
-            > is the organization described in this document! It was conceived
-            in April 2024 and debuted in November 2024. It differs from the
-            Institute in that it involves many different people, is officially
-            headquartered in Switzerland rather than Los Angeles, and is
-            focused on the translational efforts needed to bridge from the
-            basic science to commercialization, rather than simply on the
-            basic science.
-          </p>
-          <p>
-            During the initial DAO fundraise, Geoff Anders and Clarice Aiello
-            pitched the entire Quantum Biology Ecosystem, as a
-            three-organization structure needed to build a new industry. The
-            Quantum Biology DAO was explained as the second of three
-            organizations, with the intention that half of the money raised
-            would go to the Quantum Biology Institute and half to the rest of
-            the field. This was explained with the proviso that, since final
-            decision making power at the DAO rests with the token holders, all
-            allocations of money would be subject to the token holders’
-            approval.
-          </p>
+
+          <h3 class={h3Class}>Quantum Biology Incubator</h3>
           <p>
             The <a
               href="http://quantumbiology.inc"
@@ -956,9 +951,7 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             >, the Incubator is slated to launch in mid-2025:
           </p>
           <p>
-            In order to keep the three organizations distinct but aligned,
-            each was given its own overlapping but related mission. Also, it
-            was planned that the Quantum Biology Institute and the Quantum
+            It was planned that the Quantum Biology Institute and the Quantum
             Biology DAO would both receive a portion of equity from the
             Quantum Biology Incubator. If everything goes according to plan,
             every successful exit of an incubated company will feed money back
@@ -966,15 +959,18 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             this way, it becomes possible for quantum biology to become a
             completely self-sustaining sector.
           </p>
+
+          <h3 class={h3Class}>Quantum Biology Briefs</h3>
           <p>
-            The Quantum Biology Ecosystem website also contains a large number
-            of <a
-              href="http://quantumbiology.eco#briefs"
+            A large number of briefs, designed to teach people about the
+            relationship between quantum biology and other fields, were
+            created by <a
+              href="https://www.leverage.institute/"
               target="_blank"
               rel="noopener noreferrer"
-              class={lk}>briefs</a
-            >, designed to teach people about the relationship between quantum
-            biology and other fields. These include:
+              class={lk}>Leverage</a
+            >, a 501c3 dedicated to conducting foundational research and
+            supporting revolutionary science. These include:
           </p>
           <ul class="space-y-2">
             {
@@ -1086,19 +1082,15 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             had a pretty wild ride so far! Read on to learn about the ups and
             downs, as well as accomplishments and next steps.
           </p>
-          <p>As a summary, the history of the DAO can be broken down as follows:</p>
-          <ul class="space-y-2">
-            {
-              historySummary.map((h) => (
-                <li class="flex gap-3">
-                  <span class="text-pink/70 shrink-0">—</span>
-                  <span>{h}</span>
-                </li>
-              ))
-            }
-          </ul>
-
-          <h3 class={h3Class}>Pre-History 📜</h3>
+                    <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Pre-History 📜</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[0]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             For several years, Clarice Aiello had been advocating for
             resources and attention to go to the field of quantum biology.
@@ -1161,7 +1153,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             Kohlhaas, BIO’s CEO, and James Sinka, BIO’s Science Lead.
           </p>
 
-          <h3 class={h3Class}>Incubation 🌱</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Incubation 🌱</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[1]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             Initially, Geoff and Clarice were wary. This was crypto, after
             all. Clarice did not have any experience with crypto. Geoff had
@@ -1206,7 +1210,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             where was the money?
           </p>
 
-          <h3 class={h3Class}>Debut 🕺</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Debut 🕺</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[2]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             The team at BIO Protocol strongly encouraged Geoff and Clarice to
             travel to Thailand for DeSci Bangkok and Devcon 7. The two decided
@@ -1235,7 +1251,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             meant launching immediately.
           </p>
 
-          <h3 class={h3Class}>Token Auction 🪙</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Token Auction 🪙</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[3]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             From December 4 through December 16, Geoff, Clarice, and Ale
             worked non-stop. Tons of materials had already been created.
@@ -1313,7 +1341,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             side and agreed: now was the time for quantum biology.
           </p>
 
-          <h3 class={h3Class}>Initial Setup 🏗️</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Initial Setup 🏗️</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[4]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             After the auction, the team was exhausted. It was also the
             holidays, so Geoff, Clarice, and Ale took a week off. Little did
@@ -1336,14 +1376,26 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             delayed due to technical difficulties from one of BIO’s providers.
             The token eventually became available on the Solana blockchain in
             March. In the meantime, the DAO co-founders created the DAO’s
-            committees (aka “working groups) and passed a budget for the DAO.
+            working groups (aka “working groups) and passed a budget for the DAO.
             They also began proposing monthly grants to tide over the Quantum
             Biology Institute, where Clarice and Ale were working. This was
             enough to set up the DAO in a basic sense, though, of course,
             trouble was coming.
           </p>
 
-          <h3 class={h3Class}>Token Launch 🚀</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Token Launch 🚀</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[5]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             In the auction, 15% of the total supply of QBIO had been sold.
             Many people now had QBIO burning a hole in their pockets. QBIO,
@@ -1377,7 +1429,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             Ethereum blockchain. QBIO began trading on January 17th, 2025.
           </p>
 
-          <h3 class={h3Class}>Two Crashes ☄️</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Two Crashes ☄️</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[6]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             The Quantum Biology DAO team then experienced two crashes. The
             first was the QBIO token. It was initially listed at $0.03588,
@@ -1412,7 +1476,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             exclusively in ETH.
           </p>
 
-          <h3 class={h3Class}>Voting Battle ⚔️</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Voting Battle ⚔️</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[7]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             Right on the heels of two crashes, the DAO had a huge clash over
             governance. This was, in some sense, all part of the plan: DAO
@@ -1469,7 +1545,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             option to receive 10,000 QBIO from the DAO treasury.
           </p>
 
-          <h3 class={h3Class}>Recovery 💪</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Recovery 💪</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[8]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             Two token crashes and a voting battle took up a bunch of
             attention. The DAO, however, bounced back. Starting in April and
@@ -1497,14 +1585,38 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             confident and ready to win.
           </p>
 
-          <h3 class={h3Class}>Setup Complete ☑️</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Setup Complete ☑️</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[9]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             The DAO was now started to mature. DAO governance had been
-            upgraded. New committees were added and committee leaders
+            upgraded. New working groups were added and working group leaders
             selected. Everyone was ready to go.
           </p>
 
-          <h3 class={h3Class}>First Major Grant 💰</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">First Major Grant 💰</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[10]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             In June 2025, the DAO made its first major grant. It had been
             funding the Quantum Biology Institute month-to-month from February
@@ -1513,7 +1625,19 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             had been founded in the first place.
           </p>
 
-          <h3 class={h3Class}>Next Steps 🛣️</h3>
+          
+            </div>
+          </details>
+
+          <details name="history" class="group border-b border-cream/10 first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-5 [&::-webkit-details-marker]:hidden">
+              <span class="flex flex-col gap-1">
+                <span class="font-display text-xl md:text-2xl text-cream-warm">Next Steps 🛣️</span>
+                <span class="font-mono text-[12px] tracking-[0.2em] uppercase text-pink/80">{historyDates[11]}</span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 font-display text-3xl leading-none text-pink transition-transform duration-200 group-open:rotate-45">+</span>
+            </summary>
+            <div class="space-y-5 pb-6">
           <p>
             What’s next? The DAO’s next steps, after having funded the Quantum
             Biology Institute, is to figure out what else is necessary to
@@ -1521,6 +1645,8 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
             other research avenues to fund, and more. The DAO is ready, the
             future is bright — and may the quantum be with you!
           </p>
+            </div>
+          </details>
         </div>
       </article>
 
@@ -1541,11 +1667,9 @@ const h3Class = "font-display text-xl md:text-2xl text-cream-warm mt-10 mb-4";
               <span class="text-pink/70 shrink-0">—</span>
               <span>
                 <a
-                  href="http://quantumbiology.substack.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class={lk}>Quantum Biology Weekly Digest</a
-                > — weekly news about the Institute, DAO, and more
+                  href="/#qubie-news"
+                  class={lk}>Qubie News</a
+                > — Qubie’s daily feed of the latest quantum biology papers, preprints, and news
               </span>
             </li>
             <li class="flex gap-3">
