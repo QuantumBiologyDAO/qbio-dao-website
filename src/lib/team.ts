@@ -35,8 +35,8 @@ export const teamMembers: TeamMember[] = [
     role: "Cofounder, Consultant for QBI",
     img: "/images/team/ale.jpeg",
     summary:
-      "COO of the Quantum Biology Institute, designing innovative lab equipment and optimizing research operations.",
-    bio: "Alessandro Lodesani is the Institute's Chief Operating Officer, overseeing its daily research operations. With a strong background in physics and engineering, combined with extensive experience in biology research, Alessandro focuses on designing innovative devices and optimizing lab processes. Originally from Italy, Alessandro earned a Bachelor's in Mechanical Engineering and a PhD in Physics, graduating with honors from the Polytechnic University of Milan, with a specialization in spintronics and molecular interfaces. His previous research at MIT focused on topological qubits and superconducting thin films, where he successfully developed the world's most efficient superconducting diode platform. Alessandro then joined the Institute in its early days at UCLA, where he led several projects investigating the influence of weak magnetic fields on biological systems.",
+      "Consultant for the Quantum Biology Institute, designing innovative lab equipment and optimizing research operations.",
+    bio: "Alessandro Lodesani is a consultant for the Institute, overseeing its daily research operations. With a strong background in physics and engineering, combined with extensive experience in biology research, Alessandro focuses on designing innovative devices and optimizing lab processes. Originally from Italy, Alessandro earned a Bachelor's in Mechanical Engineering and a PhD in Physics, graduating with honors from the Polytechnic University of Milan, with a specialization in spintronics and molecular interfaces. His previous research at MIT focused on topological qubits and superconducting thin films, where he successfully developed the world's most efficient superconducting diode platform. Alessandro then joined the Institute in its early days at UCLA, where he led several projects investigating the influence of weak magnetic fields on biological systems.",
   },
   {
     name: "Dr. Clarice D. Aiello",
@@ -62,7 +62,11 @@ export const teamMembers: TeamMember[] = [
       "Philosopher of science and interim Director of the Science Working Group at the Quantum Biology DAO, working to decentralize science in service of truth.",
     bio: "Jonathan Heppner is a philosopher of science and interim Director of the Science Working Group at the Quantum Biology DAO. He previously served as Director of Science Communication at the ResearchHub Foundation, where he worked at the intersection of scientific publishing and decentralized research infrastructure. After encountering the Bitcoin white paper in 2017, Jonathan turned his attention to decentralizing science, working to build systems that better align scientific inquiry with truth. As a philosopher, he is driven not only by the pursuit of rigorous knowledge, but by its wise and responsible application.",
   },
-  { name: "Eren Targ", role: "Product Working Group leader", icon: "molecule" },
+  {
+    name: "Eren Targ",
+    role: "Product Working Group leader",
+    img: "/images/team/eren.jpeg",
+  },
   {
     name: "Oliver Carefull",
     role: "IP Working Group Leader",
