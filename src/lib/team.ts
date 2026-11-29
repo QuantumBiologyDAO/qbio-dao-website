@@ -66,6 +66,9 @@ export const teamMembers: TeamMember[] = [
     name: "Eren Targ",
     role: "Product Working Group leader",
     img: "/images/team/eren.jpeg",
+    summary:
+      "Leads the Product Working Group, connecting research to real-world products. A biologist with a background in web3 and DAO operations.",
+    bio: "Eren Targ leads the Quantum Biology DAO's Product Working Group, connecting research to real-world products. A biologist by training with a background in web3 and DAO operations, he joined the DAO in April 2026. He works across the Governance, IP, and Product groups, from helping with grant proposals to tackling governance challenges.",
   },
   {
     name: "Oliver Carefull",
