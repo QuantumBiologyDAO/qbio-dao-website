@@ -618,7 +618,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
       <div class={testimonials.length > 1 ? "grid md:grid-cols-2 gap-6" : "grid grid-cols-1 gap-6"}>
         {
           testimonials.map((t) => (
-            <QuoteCard quote={t.quote} author={t.author} role={t.role} tag="Voice" large={testimonials.length === 1} />
+            <QuoteCard quote={t.quote} author={t.author} role={t.role} large={testimonials.length === 1} />
           ))
         }
       </div>

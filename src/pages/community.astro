@@ -284,12 +284,12 @@ const testimonials = [
           we have five main groups:
         </p>
         <div
-          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5 md:gap-6"
+          class="flex flex-col divide-y divide-cream/10 rounded-lg border border-cream/10 bg-plum-deepest/40"
         >
           {
             workingGroups.map((g, i) => (
-              <div class="flex flex-col rounded-lg border border-cream/10 bg-plum-deepest/40 p-5 md:p-6">
-                <div class="text-pink/80 mb-5">
+              <div class="grid grid-cols-[auto_1fr] md:grid-cols-[auto_14rem_1fr] items-center gap-x-5 md:gap-x-8 gap-y-2 p-5 md:px-8 md:py-6">
+                <div class="text-pink/80 row-span-2 md:row-span-1">
                   {g.icon === "atom" && (
                     <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"  aria-hidden="true">
                       <circle cx="12" cy="12" r="1.2" fill="currentColor" />
@@ -323,13 +323,15 @@ const testimonials = [
                     </svg>
                   )}
                 </div>
-                <p class="font-sans text-[13px] tracking-[0.25em] uppercase text-pink/60 mb-2">
-                  {String(i + 1).padStart(2, "0")}
-                </p>
-                <h3 class="font-display text-lg md:text-xl text-cream-warm mb-3 leading-tight">
-                  {g.name}
-                </h3>
-                <p class="font-sans text-[16px] text-cream leading-relaxed">
+                <div>
+                  <p class="font-sans text-[13px] tracking-[0.25em] uppercase text-pink/60 mb-1">
+                    {String(i + 1).padStart(2, "0")}
+                  </p>
+                  <h3 class="font-display text-xl md:text-2xl text-cream-warm leading-tight">
+                    {g.name}
+                  </h3>
+                </div>
+                <p class="col-span-2 md:col-span-1 font-sans text-[16px] text-cream leading-relaxed">
                   {g.description}
                 </p>
               </div>
@@ -446,7 +448,7 @@ const testimonials = [
               {
                 testimonials.map((t) => (
                   <div class="w-full shrink-0">
-                    <QuoteCard quote={t.quote} author={t.author} role={t.role} tag="Voice" class="max-w-3xl mx-auto" />
+                    <QuoteCard quote={t.quote} author={t.author} role={t.role} class="max-w-3xl mx-auto" />
                   </div>
                 ))
               }
