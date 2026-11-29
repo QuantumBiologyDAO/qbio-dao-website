@@ -32,7 +32,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     name: "Dr. Alessandro Lodesani",
-    role: "Co-founder, CTO at QBI",
+    role: "Cofounder, Consultant for QBI",
     img: "/images/team/ale.jpeg",
     summary:
       "COO of the Quantum Biology Institute, designing innovative lab equipment and optimizing research operations.",
@@ -55,21 +55,41 @@ export const teamMembers: TeamMember[] = [
     bio: "Kyra Gardner is the Communications Working Group Leader for the Quantum Biology DAO, where she manages communications and social media. She joined the DAO in January of 2025 and carries out this work through Smarter with Science, a company she co-founded whose team members are also deeply involved in the quantum biology ecosystem. Despite not having as technical of a science background as some of her DAO peers, she enjoys finding ways to connect complex topics to everyday life and make them accessible to broader audiences.",
   },
   {
-    name: "Jennilyn Gaitan",
-    role: "QBI Liaison",
-    img: "/images/team/jen.jpeg",
+    name: "Jonathan Heppner",
+    role: "Science Working Group Leader",
+    img: "/images/team/jonathan.jpeg",
     summary:
-      "Operations and administration lead for the Quantum Biology Institute, with two decades of experience refining systems and processes.",
-    bio: "Jennilyn Gaitan graduated with a Bachelor of Science in Electronic Media and Film from Towson University. Since 2004, she has worked in various administrative and operational roles across multiple industries, including retail, higher education, photography, real estate, and small business operations. Jennilyn has a passion for creating and refining the systems and processes that businesses use, to run most efficiently, which has been a hallmark of her career. In November 2023, Jennilyn joined the Quantum Biology Institute, contributing her expertise to the administration and operations of the Institute.",
+      "Philosopher of science and interim Director of the Science Working Group at the Quantum Biology DAO, working to decentralize science in service of truth.",
+    bio: "Jonathan Heppner is a philosopher of science and interim Director of the Science Working Group at the Quantum Biology DAO. He previously served as Director of Science Communication at the ResearchHub Foundation, where he worked at the intersection of scientific publishing and decentralized research infrastructure. After encountering the Bitcoin white paper in 2017, Jonathan turned his attention to decentralizing science, working to build systems that better align scientific inquiry with truth. As a philosopher, he is driven not only by the pursuit of rigorous knowledge, but by its wise and responsible application.",
   },
-  { name: "Jonathan Heppner", role: "Science Working Group Leader", icon: "atom" },
   { name: "Eren Targ", role: "Product Working Group leader", icon: "molecule" },
   {
     name: "Oliver Carefull",
     role: "IP Working Group Leader",
     img: "/images/team/oliver.jpeg",
   },
-  { name: "Olli Payne", role: "Discord Manager", img: "/images/team/olli.jpeg" },
-  { name: "Cryptonurse", role: "Head Moderator", icon: "spin" },
-  { name: "DePaul", role: "Telegram Manager", icon: "wave" },
+  {
+    name: "Olli Payne",
+    role: "Discord Manager",
+    img: "/images/team/olli.jpeg",
+    summary:
+      "Founder and director of the Foundation for Future Aesthetics; moderator and community manager at the Quantum Biology DAO.",
+    bio: "Olli Payne is an optimist, a realist, and a futurist. She is the founder and director of the Foundation for Future Aesthetics, a Brooklyn-based nonprofit that uses art, design, and storytelling to help people imagine and pursue better futures. In her role at the Quantum Biology DAO, she serves as a moderator and community manager, helping to build and steward a spirit of decentralized governance in the field of Quantum Biology and beyond.",
+  },
+  {
+    name: "Yakuba Habibu",
+    role: "Head Moderator",
+    icon: "spin",
+    summary:
+      "Nigerian Web3 community builder, educator, and DeSci enthusiast with an NCE in Biology, currently pursuing a degree in Nursing.",
+    bio: "Yakuba Habibu (“Cryptonurse”) is a Nigerian Web3 community builder, educator, and DeSci enthusiast with an NCE in Biology and currently pursuing a degree in Nursing. He is passionate about the intersection of biology, healthcare, science, and decentralized technology, with experience in community building, education, ecosystem engagement, and event organization. His goal is to contribute to innovative initiatives that connect science, technology, and people to create meaningful real-world impact.",
+  },
+  {
+    name: "Paul Ojo",
+    role: "Telegram Manager",
+    icon: "wave",
+    summary:
+      "Communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations.",
+    bio: "Paul Ojo (“DePaul”) is a communications and community professional working at the intersection of decentralized science, emerging technologies, and community-led organizations. He is a Core Contributor to the Quantum Biology DAO, where he is actively involved in DAO governance, operations, moderation, and community development.\n\nWith a background in English Language and Literature and experience across Web3 and decentralized science, Paul has worked in communications, content strategy, community management, and ecosystem development. He is particularly interested in building healthy, participatory communities around emerging scientific fields and helping translate complex ideas into accessible narratives.\n\nAt Quantum Biology DAO, his work focuses on supporting the day-to-day functioning of the DAO, facilitating community participation, contributing to governance processes, and helping coordinate initiatives across the wider ecosystem.",
+  },
 ];
