@@ -1,6 +1,6 @@
 ---
 interface Props {
-  accent?: "gold" | "pink" | "teal" | "cream";
+  accent?: "gold" | "pink" | "teal" | "cream" | "institute" | "incubator";
   class?: string;
 }
 
@@ -10,6 +10,8 @@ const colorClass = {
   gold: "text-gold",
   pink: "text-pink",
   teal: "text-teal",
+  institute: "text-track-institute",
+  incubator: "text-track-incubator",
   cream: "text-cream/40",
 }[accent];
 ---

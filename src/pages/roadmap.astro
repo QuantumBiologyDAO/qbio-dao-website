@@ -150,21 +150,21 @@ const tracks: Track[] = [
 ];
 
 const accentText = {
-  teal: "text-teal",
+  teal: "text-track-institute",
   pink: "text-pink",
-  gold: "text-gold",
+  gold: "text-track-incubator",
 } as const;
 
 const accentBorder = {
-  teal: "border-teal/40",
+  teal: "border-track-institute/40",
   pink: "border-pink/40",
-  gold: "border-gold/40",
+  gold: "border-track-incubator/40",
 } as const;
 
 const accentDot = {
-  teal: "bg-teal",
+  teal: "bg-track-institute",
   pink: "bg-pink",
-  gold: "bg-gold",
+  gold: "bg-track-incubator",
 } as const;
 ---
 
@@ -216,7 +216,10 @@ const accentDot = {
       {
         tracks.map((track) => (
           <article class={bentoCard}>
-            <EyebrowLabel accent={track.accent}>{track.theme}</EyebrowLabel>
+            <EyebrowLabel
+              accent={track.accent === "teal" ? "institute" : track.accent === "gold" ? "incubator" : track.accent}
+              >{track.theme}</EyebrowLabel
+            >
             <h2 class="font-display text-2xl md:text-3xl leading-[1.05] tracking-tight text-cream-warm mb-10">
               Quantum Biology{" "}
               <em class={`italic ${accentText[track.accent]}`}>

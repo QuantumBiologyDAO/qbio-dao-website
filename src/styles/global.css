@@ -79,9 +79,16 @@
   --color-cream-warm: #eee8df;
   --color-paper: #fffcf6;
 
-  /* Illustration accents — derived from the homepage graphics */
-  --color-teal: #7dd3d3;
-  --color-gold: #e5c46b;
+  /* Accents — extracted from the hero art (2026-11-29). Everything else on
+     the site is Kyra's original palette above. Deliberately NOT the QBI blue
+     or the Incubator gold. Use sparingly. */
+  --color-teal: #249e97;
+  --color-gold: #f6c96d;
+
+  /* Ecosystem track colors — reserved for the Roadmap page (they match the
+     original roadmap graphic: QBI = blue, Incubator = gold). */
+  --color-track-institute: #60ccd3;
+  --color-track-incubator: #e2a928;
 
   /* Type families */
   --font-sans: "Apercu", system-ui, -apple-system, "Segoe UI", sans-serif;
