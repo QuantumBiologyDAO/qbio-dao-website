@@ -285,7 +285,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
   <!-- ====================================================================== -->
   <section class="relative py-6 md:py-8">
     <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <article class={bentoCard}>
+      <article class={`${bentoCard} !bg-transparent !border-2`}>
       <div class="max-w-3xl mx-auto">
         <h2
           class="font-display text-4xl md:text-5xl leading-[1.05] tracking-tight text-cream-warm mb-8"
@@ -334,7 +334,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         >
           {
             timelineEvents.map((event) => (
-              <div class="text-center px-2">
+              <div class="text-center rounded-lg border border-cream/10 bg-plum-deepest px-4 py-6">
                 <p class="font-sans text-[14px] tracking-[0.3em] uppercase text-pink mb-3">
                   {event.year}
                 </p>
@@ -455,7 +455,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
   <!-- ====================================================================== -->
   <section class="relative py-6 md:py-8">
     <div class="max-w-7xl mx-auto px-6 lg:px-12">
-      <article class={bentoCard}>
+      <article class={`${bentoCard} !bg-transparent !border-2`}>
       <div class="max-w-3xl mb-12 md:mb-16">
         <h2
           class="font-display text-3xl md:text-4xl leading-[1.05] tracking-tight text-cream-warm"
