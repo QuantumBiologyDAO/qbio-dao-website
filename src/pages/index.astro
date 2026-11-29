@@ -6,7 +6,6 @@ import EyebrowLabel from "../components/v2/EyebrowLabel.astro";
 import QuantumIcon from "../components/v2/QuantumIcon.astro";
 import { bentoCard, bentoHeading } from "../lib/v2-bg";
 import { getQubieCards } from "../lib/qubie";
-import { teamMembers as members, roleLines } from "../lib/team";
 
 // Qubie Report panel — back on (2026-11-29). Shows the 3 most recent
 // high-scoring papers/preprints from the Qubie feed, fetched at build time
@@ -220,7 +219,7 @@ const accentItalicClass = {
           <V2Cta
             href="https://quantumbiology.community"
             label="Join the community"
-            accent="teal"
+            accent="gold"
             external
           />
         </div>
@@ -592,103 +591,6 @@ const accentItalicClass = {
       )}
 
       <!-- ============================================================= -->
-      <!-- TEAM                                                    GOLD   -->
-      <!-- ============================================================= -->
-      <article class={`${bentoCard} lg:col-span-12`}>
-        <div class="mb-10">
-          <EyebrowLabel accent="teal" class="mb-4">Meet the team</EyebrowLabel>
-          <h2 class={bentoHeading}>
-            The people <em class="italic text-teal/90">behind</em> the DAO.
-          </h2>
-        </div>
-        <div
-          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-12"
-        >
-          {
-            members.map((person, i) =>
-              person.img && person.bio ? (
-                <button
-                  type="button"
-                  data-bio-trigger={`home-${i}`}
-                  class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl bg-transparent hover:bg-teal/10 transition-colors cursor-pointer outline-none appearance-none border-0 focus-visible:ring-2 focus-visible:ring-pink focus-visible:ring-offset-2 focus-visible:ring-offset-plum-darkest"
-                  aria-haspopup="dialog"
-                  aria-controls={`bio-home-${i}`}
-                >
-                  <div class="w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden bg-plum-deepest mb-4 ring-1 ring-cream/10 group-hover:ring-pink transition">
-                    <img
-                      src={person.img}
-                      alt={person.name}
-                      class="w-full h-full object-cover"
-                      loading="lazy"
-                    />
-                  </div>
-                  <h3 class="font-sans font-semibold text-[15px] text-cream mb-1">
-                    {person.name}
-                  </h3>
-                  <p class="font-sans text-[13px] uppercase tracking-[0.18em] text-teal mb-3">
-                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
-                  </p>
-                  <p class="font-sans text-[16px] text-cream/60 leading-relaxed">
-                    {person.summary}
-                  </p>
-                  <span class="mt-2 font-sans text-[13px] tracking-[0.18em] uppercase text-teal/70 group-hover:text-teal transition-colors">
-                    Read bio →
-                  </span>
-                </button>
-              ) : person.img ? (
-                /* Photo card — bio pending, so no dialog yet */
-                <div class="flex flex-col items-center text-center">
-                  <div class="w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden bg-plum-deepest mb-4 ring-1 ring-cream/10">
-                    <img
-                      src={person.img}
-                      alt={person.name}
-                      class="w-full h-full object-cover"
-                      loading="lazy"
-                    />
-                  </div>
-                  <h3 class="font-sans font-semibold text-[15px] text-cream mb-1">
-                    {person.name}
-                  </h3>
-                  <p class="font-sans text-[13px] uppercase tracking-[0.18em] text-teal">
-                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
-                  </p>
-                </div>
-              ) : (
-                /* Quantum-icon placeholder — photo/bio pending */
-                <div class="flex flex-col items-center text-center">
-                  <div class="w-24 h-24 md:w-28 md:h-28 rounded-full mb-4 border border-dashed border-cream/25 bg-plum-deepest/40 flex items-center justify-center text-pink/70">
-                    <QuantumIcon name={person.icon ?? "atom"} size={48} />
-                  </div>
-                  <h3 class="font-sans font-semibold text-[15px] text-cream mb-1">
-                    {person.name}
-                  </h3>
-                  <p class="font-sans text-[13px] uppercase tracking-[0.18em] text-teal">
-                    {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
-                  </p>
-                </div>
-              ),
-            )
-          }
-          <a
-            href="https://quantumbiology.community"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="group flex flex-col items-center text-center p-4 -m-4 rounded-2xl hover:bg-teal/10 transition-colors"
-          >
-            <div class="w-24 h-24 md:w-28 md:h-28 rounded-full mb-4 border border-dashed border-pink/40 bg-plum-deepest/40 flex items-center justify-center text-pink/70 group-hover:border-pink group-hover:text-pink transition-colors">
-              <QuantumIcon name="discord" size={52} />
-            </div>
-            <h3 class="font-sans font-semibold text-[15px] text-cream mb-1">
-              …and more
-            </h3>
-            <p class="font-sans text-[13px] uppercase tracking-[0.18em] text-teal/70 group-hover:text-teal transition-colors">
-              Meet the whole crew on Discord →
-            </p>
-          </a>
-        </div>
-      </article>
-
-      <!-- ============================================================= -->
       <!-- MERCH STORE — console-style panel matching Qubie News   PINK   -->
       <!-- Hidden behind SHOW_MERCH until the storefront goes public.     -->
       <!-- ============================================================= -->
@@ -798,93 +700,4 @@ const accentItalicClass = {
     </div>
   </section>
 
-  <!-- ====================================================================== -->
-  <!-- Bio dialogs (modal popups — only for members that have a bio)          -->
-  <!-- ====================================================================== -->
-  {
-    members.map((person, i) => person.bio && (
-      <dialog
-        id={`bio-home-${i}`}
-        class="bio-dialog p-0 rounded-lg bg-plum-darkest text-cream max-w-2xl w-[92vw] m-auto border border-cream/10"
-      >
-        <div class="relative p-8 md:p-10">
-          <button
-            type="button"
-            data-bio-close
-            aria-label="Close"
-            class="absolute top-4 right-4 p-2 rounded-full text-cream/50 hover:text-cream hover:bg-cream/5 transition-colors"
-          >
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              aria-hidden="true"
-            >
-              <line x1="18" y1="6" x2="6" y2="18" />
-              <line x1="6" y1="6" x2="18" y2="18" />
-            </svg>
-          </button>
-          <div class="flex flex-col sm:flex-row sm:items-center gap-5 mb-6 pr-8">
-            <div class="w-20 h-20 shrink-0 rounded-full overflow-hidden bg-plum-deepest ring-1 ring-cream/10">
-              <img
-                src={person.img}
-                alt={person.name}
-                class="w-full h-full object-cover"
-              />
-            </div>
-            <div>
-              <h3 class="font-display text-2xl text-cream-warm mb-1">
-                {person.name}
-              </h3>
-              <p class="font-sans text-[13px] tracking-[0.18em] uppercase text-pink">
-                {roleLines(person.role).map((l) => <span class="block">{l}</span>)}
-              </p>
-            </div>
-          </div>
-          <p class="font-sans text-[16px] md:text-base text-cream leading-relaxed">
-            {person.bio}
-          </p>
-        </div>
-      </dialog>
-    ))
-  }
 </V2Layout>
-
-<style is:global>
-  /* Dialog backdrop for v2 (dark, blurred to match aesthetic) */
-  .bio-dialog::backdrop {
-    background-color: rgba(18, 8, 16, 0.75);
-    backdrop-filter: blur(4px);
-  }
-
-</style>
-
-<script>
-  const triggers = document.querySelectorAll<HTMLButtonElement>(
-    "[data-bio-trigger]",
-  );
-  triggers.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const id = btn.getAttribute("data-bio-trigger");
-      const dialog = document.getElementById(
-        `bio-${id}`,
-      ) as HTMLDialogElement | null;
-      dialog?.showModal();
-    });
-  });
-
-  const dialogs = document.querySelectorAll<HTMLDialogElement>(".bio-dialog");
-  dialogs.forEach((d) => {
-    d.addEventListener("click", (e) => {
-      if (e.target === d) d.close();
-    });
-    d.querySelector("[data-bio-close]")?.addEventListener("click", () =>
-      d.close(),
-    );
-  });
-</script>
