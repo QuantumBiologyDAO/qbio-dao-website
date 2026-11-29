@@ -216,10 +216,6 @@ const accentDot = {
       {
         tracks.map((track) => (
           <article class={bentoCard}>
-            <EyebrowLabel
-              accent={track.accent === "teal" ? "institute" : track.accent === "gold" ? "incubator" : track.accent}
-              >{track.theme}</EyebrowLabel
-            >
             <h2 class="font-display text-2xl md:text-3xl leading-[1.05] tracking-tight text-cream-warm mb-10">
               Quantum Biology{" "}
               <em class={`italic ${accentText[track.accent]}`}>
@@ -277,7 +273,6 @@ const accentDot = {
 
     <!-- How the tracks connect -->
     <article class={`${bentoCard} mt-6 lg:mt-7`}>
-      <EyebrowLabel accent="teal">How the tracks connect</EyebrowLabel>
       <h2 class={`${bentoHeading} mb-6`}>
         Three tracks, one <em class="italic text-teal/90">field</em>.
       </h2>
@@ -303,7 +298,6 @@ const accentDot = {
     <!-- The original published roadmap graphic (self-hosted copy of the
          quantumbiology.eco source SVG). Wide — scrolls sideways. -->
     <article class={`${bentoCard} mt-6 lg:mt-7`}>
-      <EyebrowLabel accent="gold">The original graphic</EyebrowLabel>
       <h2 class={`${bentoHeading} mb-4`}>
         The full roadmap, as <em class="italic text-gold/90">published</em>.
       </h2>
