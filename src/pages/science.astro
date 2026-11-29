@@ -122,6 +122,9 @@ const timelineEvents = [
 // the briefs ("Paths to commercialization") and tadpole-study links have no
 // URLs yet, so they're hidden until someone supplies them — flip the flag
 // and fill in the href to bring one back.
+// "Further reading / Explore the foundations" section hidden 2026-11-29 per
+// Olli's call (Kyra: "a bundle of random sources"). Flip to true to restore.
+const SHOW_FOUNDATIONS = false;
 const SHOW_BRIEFS_LINK = false;
 const SHOW_TADPOLE_LINK = false;
 
@@ -198,7 +201,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
           </span>
         </h1>
         <p
-          class="mt-8 font-sans text-[14px] text-cream leading-relaxed max-w-md"
+          class="mt-8 font-sans text-[15px] text-cream leading-relaxed max-w-md"
         >
           Learn what quantum biology is and how we're building a new,
           decentralized process to fund its most important experiments.
@@ -229,7 +232,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         What is <em class="italic text-pink/90">quantum</em> biology?
       </h2>
       <div
-        class="font-sans text-[15px] text-cream leading-relaxed space-y-5"
+        class="font-sans text-[16px] text-cream leading-relaxed space-y-5"
       >
         <p>
           Quantum biology is an emerging scientific field that explores how life
@@ -270,7 +273,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
       </aside>
 
       <div
-        class="font-sans text-[15px] text-cream leading-relaxed space-y-5"
+        class="font-sans text-[16px] text-cream leading-relaxed space-y-5"
       >
         <p>
           Researchers have found quantum effects at work in photosynthesis,
@@ -298,7 +301,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
           A brief <em class="italic text-pink/90">history</em>.
         </h2>
         <div
-          class="font-sans text-[15px] text-cream leading-relaxed space-y-5"
+          class="font-sans text-[16px] text-cream leading-relaxed space-y-5"
         >
           <p>
             Soon after the birth of quantum physics in the 1920s and 30s,
@@ -352,7 +355,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
                 <p class="font-display text-base md:text-lg text-cream-warm mb-2 leading-tight">
                   {event.title}
                 </p>
-                <p class="font-sans text-[12.5px] text-cream/60 leading-snug max-w-[18ch] mx-auto">
+                <p class="font-sans text-[13.5px] text-cream/60 leading-snug max-w-[18ch] mx-auto">
                   {event.caption}
                 </p>
               </div>
@@ -404,7 +407,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         are we interested in?
       </h2>
       <div
-        class="font-sans text-[15px] text-cream leading-relaxed space-y-5"
+        class="font-sans text-[16px] text-cream leading-relaxed space-y-5"
       >
         <p>
           There are many "flavors" of quantum biology — from birds navigating
@@ -491,6 +494,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
   <!-- ====================================================================== -->
   <!-- 06 — EXPLORE THE FOUNDATIONS  (4-up pill row)                           -->
   <!-- ====================================================================== -->
+  {SHOW_FOUNDATIONS && (
   <section class="relative py-6 md:py-8">
     <div class="max-w-7xl mx-auto px-6 lg:px-12">
       <article class={bentoCard}>
@@ -511,7 +515,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
               rel={f.external ? "noopener noreferrer" : undefined}
               class="group flex items-center justify-between gap-3 rounded-md border border-cream/10 hover:border-pink/40 hover:bg-pink/5 transition-colors px-4 py-4"
             >
-              <span class="font-sans text-[13px] text-cream/85 leading-snug">
+              <span class="font-sans text-[14px] text-cream/85 leading-snug">
                 {f.label}
               </span>
               <svg
@@ -546,6 +550,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
       </article>
     </div>
   </section>
+  )}
 
   <!-- ====================================================================== -->
   <!-- 07 — INSTITUTE  (left lockup + right copy + CTA)                        -->
@@ -572,7 +577,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
             <em class="italic text-teal/90">Institute</em>.
           </h2>
           <div
-            class="font-sans text-[14px] text-cream leading-relaxed space-y-4"
+            class="font-sans text-[15px] text-cream leading-relaxed space-y-4"
           >
             <p>
               We made the largest grant for quantum biological instrumentation
@@ -591,7 +596,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
               accent="teal"
               external
             />
-            <p class="font-sans text-[12px] text-cream/60 leading-relaxed">
+            <p class="font-sans text-[13px] text-cream/60 leading-relaxed">
               The Quantum Biology Institute is committed to an open science
               model of research. To view all their previous and ongoing work,
               check out
@@ -669,14 +674,14 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         The granting <em class="italic text-pink/90">process</em>.
       </h2>
       <p
-        class="font-sans text-[15px] text-cream leading-relaxed max-w-2xl mx-auto mb-3"
+        class="font-sans text-[16px] text-cream leading-relaxed max-w-2xl mx-auto mb-3"
       >
         We're building a new way to fund quantum biology — one that's
         community-driven, transparent, and designed to support experiments that
         matter.
       </p>
       <p
-        class="font-sans text-[15px] text-cream leading-relaxed max-w-2xl mx-auto mb-10"
+        class="font-sans text-[16px] text-cream leading-relaxed max-w-2xl mx-auto mb-10"
       >
         The full granting process is still in development. If you have ideas:
       </p>

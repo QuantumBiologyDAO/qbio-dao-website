@@ -3,16 +3,13 @@
 // The Qubie Report has no CORS headers on /feed.json, so a browser-side
 // fetch from this site is blocked. Instead we fetch server-side during
 // `astro build` and bake the results in. The list therefore refreshes on
-// each rebuild/deploy (the upstream feed itself refreshes twice daily).
+// each rebuild/deploy (a scheduled GitHub Action rebuilds once a day).
 //
 // Selection mirrors the Qubie Report's own "Featured" strips: score >= 10,
 // filtered by category, sorted newest-first. The homepage panel mixes the
 // research wire (paper/preprint/news) and the videos page, which use
 // different FEATURED_CATEGORIES on the upstream site but share /feed.json.
 const FEED_URL = "https://qubiereport.up.railway.app/feed.json";
-
-export const QUBIE_SITE_URL = "https://qubiereport.up.railway.app/";
-export const QUBIE_CHATTER_URL = "https://qubiereport.up.railway.app/chatter";
 
 const SCORE_THRESHOLD = 10;
 
@@ -57,7 +54,7 @@ function formatDate(iso: string): string {
 function toArticle(a: FeedItem): QubieArticle {
   return {
     title: a.title ?? "",
-    link: a.link ?? QUBIE_SITE_URL,
+    link: a.link ?? "",
     source: a.source ?? "",
     category: a.source_category ?? "",
     date: formatDate(a.date_iso ?? ""),
@@ -87,6 +84,7 @@ function pickFeatured(
 ): QubieArticle[] {
   const set = new Set(categories);
   return items
+    .filter((a) => !!a.link)
     .filter((a) => (a.score ?? 0) >= SCORE_THRESHOLD)
     .filter((a) => set.has(a.source_category ?? ""))
     .sort((a, b) => (b.date_iso ?? "").localeCompare(a.date_iso ?? ""))
@@ -95,7 +93,7 @@ function pickFeatured(
 }
 
 // What the homepage Qubie News panel renders: two streams from one feed —
-// the top `researchN` items from the research wire (paper/preprint/news)
+// the top `researchN` items from the research wire (papers + preprints only)
 // shown as rich cards, plus a mixed strip below combining `chatterN` items
 // from /chatter (forums + social) with `videoN` videos, re-sorted by date.
 export async function getQubieCards(
@@ -105,7 +103,7 @@ export async function getQubieCards(
 ): Promise<{ research: QubieArticle[]; chatter: QubieArticle[] }> {
   const feed = await loadFeed();
   if (feed.length === 0) return { research: [], chatter: [] };
-  const research = pickFeatured(feed, ["paper", "preprint", "news"], researchN);
+  const research = pickFeatured(feed, ["paper", "preprint"], researchN);
   const fromChatter = pickFeatured(feed, ["forums", "social"], chatterN);
   const fromVideos = pickFeatured(feed, ["video"], videoN);
   const chatter = [...fromChatter, ...fromVideos].sort((a, b) =>

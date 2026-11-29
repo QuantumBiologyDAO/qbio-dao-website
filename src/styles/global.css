@@ -86,4 +86,11 @@
   /* Type families */
   --font-sans: "Apercu", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Chap", Georgia, "Times New Roman", serif;
+
+  /* Body type scale — bumped ~1px (Kyra's "slightly larger font" ask,
+     2026-11-29). Only body sizes; headings (xl and up) are unchanged. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
 }

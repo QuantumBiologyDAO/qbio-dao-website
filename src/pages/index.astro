@@ -5,14 +5,15 @@ import SynergyCta from "../components/v2/SynergyCta.astro";
 import EyebrowLabel from "../components/v2/EyebrowLabel.astro";
 import QuantumIcon from "../components/v2/QuantumIcon.astro";
 import { bentoCard, bentoHeading } from "../lib/v2-bg";
-import { getQubieCards, QUBIE_SITE_URL } from "../lib/qubie";
+import { getQubieCards } from "../lib/qubie";
 import { teamMembers as members } from "../lib/team";
 
-// Qubie News — hidden 2026-11 per the feedback round (Olli will rework it
-// later); flip SHOW_QUBIE to true to bring the section back. Feed is
-// pulled at build time — top 3 research items only; the chatter/video
-// strip was dropped 2026-08 (raise the second/third args to restore it).
-const SHOW_QUBIE = false;
+// Qubie Report panel — back on (2026-11-29). Shows the 3 most recent
+// high-scoring papers/preprints from the Qubie feed, fetched at build time
+// and refreshed by a daily scheduled rebuild (not mentioned on the page). No links to the report site
+// itself: cards link straight to the papers. Flip SHOW_QUBIE to false to
+// hide the whole panel.
+const SHOW_QUBIE = true;
 const { research: qubieResearch, chatter: qubieChatter } = SHOW_QUBIE
   ? await getQubieCards(3, 0, 0)
   : { research: [], chatter: [] };
@@ -197,7 +198,7 @@ const accentItalicClass = {
           </span>
         </h1>
         <p
-          class="mt-8 font-sans text-[14px] text-cream leading-relaxed max-w-md"
+          class="mt-8 font-sans text-[15px] text-cream leading-relaxed max-w-md"
         >
           The Quantum Biology DAO accelerates the quantum biology field through
           community building, open governance, scientific experimentation,
@@ -247,7 +248,7 @@ const accentItalicClass = {
               QBIO.
             </h2>
             <p
-              class="mt-6 font-sans text-[14px] text-cream leading-relaxed max-w-md"
+              class="mt-6 font-sans text-[15px] text-cream leading-relaxed max-w-md"
             >
               A community-run organization advancing the field of quantum
               biology, governed by the QBIO token. The DAO funds research,
@@ -284,7 +285,7 @@ const accentItalicClass = {
                     >
                       {s.value}
                     </p>
-                    <p class="font-sans text-[11px] md:text-[12px] tracking-[0.12em] uppercase text-cream/55 mt-3 leading-snug">
+                    <p class="font-sans text-[11px] md:text-[13px] tracking-[0.12em] uppercase text-cream/55 mt-3 leading-snug">
                       {s.label}
                     </p>
                   </div>
@@ -328,7 +329,7 @@ const accentItalicClass = {
                 <h3 class="font-display text-xl md:text-2xl text-cream-warm mb-4 leading-tight">
                   {org.name}
                 </h3>
-                <p class="font-sans text-[13px] text-cream leading-relaxed mb-6 grow">
+                <p class="font-sans text-[14px] text-cream leading-relaxed mb-6 grow">
                   {org.body}
                 </p>
                 {org.cta && org.href && org.synergy && (
@@ -373,7 +374,7 @@ const accentItalicClass = {
               <em class="italic text-teal/90">Institute</em>.
             </h2>
             <div
-              class="font-sans text-[14px] text-cream leading-relaxed space-y-4"
+              class="font-sans text-[15px] text-cream leading-relaxed space-y-4"
             >
               <p>
                 We made the largest grant for quantum biological
@@ -393,7 +394,7 @@ const accentItalicClass = {
                 accent="teal"
                 external
               />
-              <p class="font-sans text-[12px] text-cream/60 leading-relaxed">
+              <p class="font-sans text-[13px] text-cream/60 leading-relaxed">
                 The Quantum Biology Institute is committed to an open science
                 model of research. To view all their previous and ongoing
                 work, check out
@@ -412,7 +413,7 @@ const accentItalicClass = {
 
       <!-- ============================================================= -->
       <!-- QUBIE NEWS (build-time feed from the Qubie Report)      PINK   -->
-      <!-- Hidden behind SHOW_QUBIE until Olli reworks the section.       -->
+      <!-- Top 3 recent papers/preprints; no link to the report site.      -->
       <!-- ============================================================= -->
       {SHOW_QUBIE && (
       <article
@@ -441,24 +442,16 @@ const accentItalicClass = {
             class="flex items-center gap-2 font-mono text-[10px] tracking-[0.15em] uppercase text-cream/45"
           >
             <span>{qubieTotal} items</span>
-            <span class="text-cream/25">·</span>
-            <span>refreshes 2&times;/day</span>
           </div>
         </div>
 
-        {/* Inner header — display heading + see-more CTA */}
+        {/* Inner header — display heading */}
         <div
           class="flex flex-wrap items-end justify-between gap-6 border-b border-cream/10 px-6 py-6 md:px-8 md:py-8"
         >
           <h2 class={bentoHeading}>
             Latest from the <em class="italic text-pink/90">field</em>.
           </h2>
-          <V2Cta
-            href={QUBIE_SITE_URL}
-            label="See the full feed"
-            accent="pink"
-            external
-          />
         </div>
 
         <div class="p-5 md:p-6">
@@ -483,7 +476,7 @@ const accentItalicClass = {
                         <span class="text-cream/45">{docId}</span>
                         <span class="text-pink">{a.category.toUpperCase()}</span>
                       </div>
-                      <h3 class="font-sans font-semibold text-[15px] leading-snug text-cream line-clamp-3">
+                      <h3 class="font-sans font-semibold text-[16px] leading-snug text-cream line-clamp-3">
                         {a.title}
                       </h3>
                       <p class="mt-2 flex flex-wrap items-center gap-x-2 font-mono text-[10px] tracking-wide text-cream/45">
@@ -512,7 +505,7 @@ const accentItalicClass = {
                         </div>
                       )}
                       {a.blurb && (
-                        <p class="mt-3 grow font-sans text-[12px] leading-relaxed text-cream/55 line-clamp-3">
+                        <p class="mt-3 grow font-sans text-[13px] leading-relaxed text-cream/55 line-clamp-3">
                           {a.blurb}
                         </p>
                       )}
@@ -556,7 +549,7 @@ const accentItalicClass = {
                         <span class="text-cream/40">{docId}</span>
                         <span class="text-pink">{a.category.toUpperCase()}</span>
                       </div>
-                      <h3 class="font-sans font-medium text-[13px] leading-snug text-cream line-clamp-3">
+                      <h3 class="font-sans font-medium text-[14px] leading-snug text-cream line-clamp-3">
                         {a.title}
                       </h3>
                       <p class="mt-2 flex flex-wrap items-center gap-x-2 font-mono text-[10px] tracking-wide text-cream/45">
@@ -576,7 +569,7 @@ const accentItalicClass = {
                         </span>
                       </div>
                       {a.blurb && (
-                        <p class="mt-3 grow font-sans text-[12px] leading-relaxed text-cream/55 line-clamp-6">
+                        <p class="mt-3 grow font-sans text-[13px] leading-relaxed text-cream/55 line-clamp-6">
                           {a.blurb}
                         </p>
                       )}
@@ -588,7 +581,7 @@ const accentItalicClass = {
           }
 
           {qubieTotal === 0 && (
-            <p class="font-sans text-[14px] text-cream/60 leading-relaxed max-w-2xl">
+            <p class="font-sans text-[15px] text-cream/60 leading-relaxed max-w-2xl">
               Fresh quantum-biology research and chatter — surfaced by Qubie.
               Head over to the Qubie Report for the latest.
             </p>
@@ -770,7 +763,7 @@ const accentItalicClass = {
                       class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>
-                  <h3 class="font-sans font-medium text-[13px] leading-snug text-cream line-clamp-2">
+                  <h3 class="font-sans font-medium text-[14px] leading-snug text-cream line-clamp-2">
                     {p.name}
                   </h3>
                   <p class="mt-2 flex items-center gap-2 font-mono text-[10px] tracking-wide text-cream/45">
