@@ -9,6 +9,8 @@ import { dotGraphic } from "../lib/dot-graphic";
 // and colour as the science neuron and community chain.
 const torusDotsSvg = await dotGraphic("public/images/graphics/torus.png", {
   color: "#ffceec",
+  sampleStep: 8,
+  alphaThreshold: 70,
 });
 
 // The full explainer now lives on-site as a branded page (built 2026-08
@@ -129,7 +131,7 @@ const faqs: FAQ[] = [
   <!-- ====================================================================== -->
   <section class="relative pb-16 md:pb-24">
     <div
-      class="absolute top-16 right-0 w-full sm:w-[80%] lg:top-24 lg:right-6 lg:w-[48%] xl:w-[44%] pointer-events-none opacity-[0.28] sm:opacity-[0.5] [&_svg]:block [&_svg]:w-full [&_svg]:max-w-none"
+      class="absolute top-16 right-0 w-full sm:w-[90%] lg:top-28 lg:right-2 lg:w-[58%] xl:w-[53%] -rotate-[15deg] pointer-events-none opacity-[0.28] sm:opacity-[0.5] [&_svg]:block [&_svg]:w-full [&_svg]:max-w-none"
       set:html={torusDotsSvg}
       aria-label="Torus rendered as a field of dots"
     >
