@@ -32,7 +32,7 @@ export const teamMembers: TeamMember[] = [
   },
   {
     name: "Dr. Alessandro Lodesani",
-    role: "Cofounder, Consultant for QBI",
+    role: "Co-founder, Consultant for QBI",
     img: "/images/team/ale.jpeg",
     summary:
       "Consultant for the Quantum Biology Institute, designing innovative lab equipment and optimizing research operations.",
