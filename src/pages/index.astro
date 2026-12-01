@@ -258,38 +258,21 @@ const accentItalicClass = {
               biology, governed by the QBIO token. The DAO funds research,
               builds open tools, and welcomes anyone who wants to help.
             </p>
-            <div class="mt-8 flex flex-col items-start gap-5">
-              {/* Restored 2026-08 — /explainer is now the full branded
-                  explainer page (was a coming-soon stub). Opens in a new
-                  tab per Olli's spec. */}
-              <V2Cta
-                href="/explainer"
-                label="Read the full explainer"
-                accent="teal"
-                external
-              />
-              <V2Cta
-                href="https://quantumbiology.community"
-                label="Join the community"
-                accent="gold"
-                external
-              />
-            </div>
           </div>
           <div class="lg:col-span-7">
             <div class="grid grid-cols-2 gap-5 md:gap-6 auto-rows-fr">
               {
                 tldrStats.map((s) => (
-                  <div class="rounded-lg border border-cream/10 bg-plum-deepest/40 p-6 md:p-8">
+                  <div class="rounded-lg border border-cream/10 bg-plum-deepest/40 p-4 md:p-8 min-w-0">
                     <p
                       class:list={[
-                        "font-display text-3xl md:text-4xl lg:text-5xl leading-none",
+                        "font-display text-2xl md:text-4xl lg:text-5xl leading-none",
                         accentTextClass[s.accent],
                       ]}
                     >
                       {s.value}
                     </p>
-                    <p class="font-sans text-[14px] md:text-[14px] tracking-[0.12em] uppercase text-cream/55 mt-3 leading-snug">
+                    <p class="font-sans text-[11px] md:text-[14px] tracking-[0.08em] md:tracking-[0.12em] uppercase text-cream/55 mt-2 md:mt-3 leading-snug break-words">
                       {s.label}
                     </p>
                   </div>
@@ -359,58 +342,43 @@ const accentItalicClass = {
       </article>
 
       <!-- ============================================================= -->
-      <!-- FEATURED GRANTEE — Quantum Biology Institute             TEAL  -->
+      <!-- LATEST FROM X — official X (Twitter) timeline embed      TEAL  -->
+      <!-- Replaces the Featured Grantee panel (2026-11-30). The embed is   -->
+      <!-- loaded by X's own widgets.js; the plain link inside it is the    -->
+      <!-- fallback if the script is blocked or the timeline can't load.    -->
       <!-- ============================================================= -->
       <article class={`${bentoCard} lg:col-span-12`}>
-        <div class="grid lg:grid-cols-[1fr_1.3fr] gap-10 lg:gap-14 items-center mt-2">
-          <div class="aspect-square rounded-lg overflow-hidden">
-            <img
-              src="/images/brand/qbi-institute-lockup.png"
-              alt="Quantum Biology Institute"
-              class="w-full h-full object-cover"
-            />
-          </div>
+        <div class="grid lg:grid-cols-[1fr_1.3fr] gap-10 lg:gap-14 items-start mt-2">
           <div>
             <h2 class={`${bentoHeading} mb-6`}>
-              The Quantum Biology
-              <em class="italic text-teal/90">Institute</em>.
+              Follow along on <em class="italic text-teal/90">X</em>.
             </h2>
-            <div
-              class="font-sans text-[16px] text-cream leading-relaxed space-y-4"
-            >
-              <p>
-                We made the largest grant for quantum biological
-                instrumentation in history to the Quantum Biology Institute — a
-                nonprofit lab in Los Angeles funding real scientists doing real
-                experiments.
-              </p>
-              <p>
-                The Institute is building a quantum microscope to detect
-                electron spin states inside live cells.
-              </p>
-            </div>
-            <div class="mt-8 flex flex-col items-start gap-5">
+            <p class="font-sans text-[16px] text-cream leading-relaxed">
+              News, grants, governance votes and community highlights from the
+              Quantum Biology DAO, as they happen.
+            </p>
+            <div class="mt-8">
               <V2Cta
-                href="https://quantumbiology.org"
-                label="Visit the Institute"
+                href="https://x.com/QuantumBioDAO"
+                label="Follow @QuantumBioDAO"
                 accent="teal"
                 external
               />
-              <p class="font-sans text-[16px] text-cream/60 leading-relaxed">
-                The Quantum Biology Institute is committed to an open science
-                model of research. To view all their previous and ongoing
-                work, check out
-                <a
-                  href="https://data.quantumbiology.org/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-teal hover:text-teal/80 underline underline-offset-2"
-                  >this link</a
-                >.
-              </p>
             </div>
           </div>
+          <div class="rounded-lg overflow-hidden border border-cream/10 bg-plum-deepest/40 p-2">
+            <a
+              class="twitter-timeline"
+              data-theme="dark"
+              data-height="560"
+              data-chrome="noheader nofooter noborders transparent"
+              data-dnt="true"
+              href="https://twitter.com/QuantumBioDAO?ref_src=twsrc%5Etfw"
+              >Posts by @QuantumBioDAO</a
+            >
+          </div>
         </div>
+        <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
       </article>
 
       <!-- ============================================================= -->
