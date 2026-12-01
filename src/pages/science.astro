@@ -330,7 +330,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
         </svg>
 
         <div
-          class="relative grid grid-cols-2 lg:grid-cols-4 gap-y-12 gap-x-6"
+          class="relative grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-6 sm:gap-y-12 gap-x-6"
         >
           {
             timelineEvents.map((event) => (
@@ -347,7 +347,7 @@ const neuronDotsSvg = await dotGraphic("public/images/graphics/neuron.png", {
                 <p class="font-display text-base md:text-lg text-cream-warm mb-2 leading-tight">
                   {event.title}
                 </p>
-                <p class="font-sans text-[16px] text-cream/60 leading-snug max-w-[18ch] mx-auto">
+                <p class="font-sans text-[16px] text-cream/60 leading-snug sm:max-w-[18ch] mx-auto">
                   {event.caption}
                 </p>
               </div>
