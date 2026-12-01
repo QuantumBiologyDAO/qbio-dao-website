@@ -191,21 +191,26 @@ const testimonials = [
           </p>
         </div>
 
-        <!-- Video: full-bleed panel on the right edge of the card on desktop
-             (cropped to cover, so no frame/letterbox); under the text, as a
-             framed 9:16 player, on tablet/mobile. -->
+        <!-- Video: the original "Faces of the DAO" file (self-hosted, 720x1280).
+             Desktop: full-bleed panel on the right edge of the card; the
+             video is cropped to cover whatever height the card has, so it
+             never letterboxes when the window is resized. Tablet/mobile:
+             framed 9:16 player under the text. -->
         <div
-          class="relative mt-10 mx-auto w-full max-w-[300px] aspect-[9/16] h-auto overflow-hidden rounded-lg border border-cream/15 lg:[container-type:size] lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:mx-0 lg:max-w-none lg:w-[380px] xl:w-[420px] lg:aspect-auto lg:rounded-none lg:border-0 lg:border-l"
+          class="relative mt-10 mx-auto w-full max-w-[300px] aspect-[9/16] overflow-hidden rounded-lg border border-cream/15 bg-plum-darkest lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:mx-0 lg:max-w-none lg:w-[380px] xl:w-[420px] lg:aspect-auto lg:rounded-none lg:border-0 lg:border-l"
         >
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/EQq1UB2bpPs?autoplay=1&mute=1&loop=1&playlist=EQq1UB2bpPs&playsinline=1&rel=0"
-            title="Quantum Biology DAO community video"
-            class="absolute inset-0 w-full h-full lg:inset-auto lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2 lg:w-[max(100cqw,calc(100cqh*9/16))] lg:h-[max(100cqh,calc(100cqw*16/9))]"
-            loading="lazy"
-            allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen
-          ></iframe>
+          <video
+            class="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
+            src="/videos/faces-of-the-dao.mp4"
+            poster="/videos/faces-of-the-dao-poster.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            aria-label="Faces of the DAO — members of the Quantum Biology DAO community"
+          ></video>
         </div>
       </article>
 

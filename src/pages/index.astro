@@ -342,14 +342,14 @@ const accentItalicClass = {
       </article>
 
       <!-- ============================================================= -->
-      <!-- LATEST FROM X — official X (Twitter) timeline embed      TEAL  -->
-      <!-- Replaces the Featured Grantee panel (2026-11-30). The embed is   -->
-      <!-- loaded by X's own widgets.js; the plain link inside it is the    -->
-      <!-- fallback if the script is blocked or the timeline can't load.    -->
+      <!-- FOLLOW ON X — static card                                TEAL  -->
+      <!-- Replaces the Featured Grantee panel (2026-11-30). The live X     -->
+      <!-- timeline embed didn't load reliably on mobile, so this is a      -->
+      <!-- plain card. TODO: feature a hand-picked post here.               -->
       <!-- ============================================================= -->
       <article class={`${bentoCard} lg:col-span-12`}>
-        <div class="grid lg:grid-cols-[1fr_1.3fr] gap-10 lg:gap-14 items-start mt-2">
-          <div>
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8 md:gap-12 mt-2">
+          <div class="max-w-2xl">
             <h2 class={`${bentoHeading} mb-6`}>
               Follow along on <em class="italic text-teal/90">X</em>.
             </h2>
@@ -357,28 +357,16 @@ const accentItalicClass = {
               News, grants, governance votes and community highlights from the
               Quantum Biology DAO, as they happen.
             </p>
-            <div class="mt-8">
-              <V2Cta
-                href="https://x.com/QuantumBioDAO"
-                label="Follow @QuantumBioDAO"
-                accent="teal"
-                external
-              />
-            </div>
           </div>
-          <div class="rounded-lg overflow-hidden border border-cream/10 bg-plum-deepest/40 p-2">
-            <a
-              class="twitter-timeline"
-              data-theme="dark"
-              data-height="560"
-              data-chrome="noheader nofooter noborders transparent"
-              data-dnt="true"
-              href="https://twitter.com/QuantumBioDAO?ref_src=twsrc%5Etfw"
-              >Posts by @QuantumBioDAO</a
-            >
+          <div class="shrink-0">
+            <V2Cta
+              href="https://x.com/QuantumBioDAO"
+              label="Follow @QuantumBioDAO"
+              accent="teal"
+              external
+            />
           </div>
         </div>
-        <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
       </article>
 
       <!-- ============================================================= -->
