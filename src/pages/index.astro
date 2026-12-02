@@ -7,14 +7,14 @@ import QuantumIcon from "../components/v2/QuantumIcon.astro";
 import { bentoCard, bentoHeading } from "../lib/v2-bg";
 import { getQubieCards } from "../lib/qubie";
 
-// Qubie Report panel — back on (2026-11-29). Shows the 3 most recent
+// Qubie Report panel — back on (2026-11-29). Shows the 6 most recent
 // high-scoring papers/preprints from the Qubie feed, fetched at build time
 // and refreshed by a daily scheduled rebuild (not mentioned on the page). No links to the report site
 // itself: cards link straight to the papers. Flip SHOW_QUBIE to false to
 // hide the whole panel.
 const SHOW_QUBIE = true;
 const { research: qubieResearch, chatter: qubieChatter } = SHOW_QUBIE
-  ? await getQubieCards(3, 0, 0)
+  ? await getQubieCards(6, 0, 0)
   : { research: [], chatter: [] };
 const qubieTotal = qubieResearch.length + qubieChatter.length;
 
@@ -186,6 +186,7 @@ const accentItalicClass = {
       class="relative max-w-7xl mx-auto px-6 lg:px-12 pt-28 lg:pt-32 z-10"
     >
       <div class="lg:max-w-[58%]">
+        <EyebrowLabel accent="pink">Quantum Biology DAO</EyebrowLabel>
         <h1
           class="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-[5rem] leading-[0.95] tracking-tight text-cream-warm"
         >
@@ -413,11 +414,11 @@ const accentItalicClass = {
         </div>
 
         <div class="p-5 md:p-6">
-          {/* Research wire — top 3, rich cards */}
+          {/* Research wire — top 6 (first 3 on mobile), rich cards */}
           {
             qubieResearch.length > 0 && (
               <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
-                {qubieResearch.map((a) => {
+                {qubieResearch.map((a, i) => {
                   const h = qubieHash(a.link);
                   const docId =
                     "QR-" +
@@ -428,7 +429,7 @@ const accentItalicClass = {
                       href={a.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="qubie-card relative flex flex-col rounded border border-cream/10 bg-plum-deepest/50 p-5"
+                      class={`qubie-card relative ${i >= 3 ? "hidden sm:flex" : "flex"} flex-col rounded border border-cream/10 bg-plum-deepest/50 p-5`}
                     >
                       <div class="mb-4 flex items-center justify-between gap-2 font-mono text-[12px] uppercase tracking-[0.25em]">
                         <span class="text-cream/45">{docId}</span>
