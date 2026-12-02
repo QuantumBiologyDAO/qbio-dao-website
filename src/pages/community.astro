@@ -193,14 +193,14 @@ const testimonials = [
 
         <!-- Video: the original "Faces of the DAO" file (self-hosted, 720x1280).
              Desktop: full-bleed panel on the right edge of the card; the
-             video is cropped to cover whatever height the card has, so it
-             never letterboxes when the window is resized. Tablet/mobile:
+             video is always shown in full (object-contain, never cropped, so
+             name titles are never cut off); any spare space is plum. Tablet/mobile:
              framed 9:16 player under the text. -->
         <div
           class="relative mt-10 mx-auto w-full max-w-[300px] aspect-[9/16] overflow-hidden rounded-lg border border-cream/15 bg-plum-darkest lg:absolute lg:inset-y-0 lg:right-0 lg:mt-0 lg:mx-0 lg:max-w-none lg:w-[380px] xl:w-[420px] lg:aspect-auto lg:rounded-none lg:border-0 lg:border-l"
         >
           <video
-            class="absolute inset-0 h-full w-full object-cover object-[50%_30%]"
+            class="absolute inset-0 h-full w-full object-contain object-center"
             src="/videos/faces-of-the-dao.mp4"
             poster="/videos/faces-of-the-dao-poster.jpg"
             autoplay
